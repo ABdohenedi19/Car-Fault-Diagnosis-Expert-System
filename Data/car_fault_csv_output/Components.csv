@@ -1,0 +1,100 @@
+﻿Component_ID,Component_Name,System_ID
+C001,ABS Control Module,SYS001
+C002,ABS Wheel Speed Sensor,SYS001
+C003,Brake Booster,SYS001
+C004,Brake Caliper,SYS001
+C005,Brake Hose,SYS001
+C006,Brake Master Cylinder,SYS001
+C007,Brake Pad,SYS001
+C008,Brake Rotor,SYS001
+C009,Brake Shoe & Drum,SYS001
+C010,AC Compressor,SYS002
+C011,AC Condenser,SYS002
+C012,AC Evaporator,SYS002
+C013,AC Recharge,SYS002
+C014,Air Conditioning Diagnosis,SYS002
+C015,Cabin Air Filter,SYS002
+C016,Heater Blower Motor,SYS002
+C017,Heater Blower Motor Resistor,SYS002
+C018,Coolant/Antifreeze,SYS003
+C019,Coolant Leak Diagnosis,SYS003
+C020,Engine Cooling System,SYS003
+C021,Heater Core,SYS003
+C022,Heater Hose,SYS003
+C023,Radiator/Cooling Fan,SYS003
+C024,Radiator Hose,SYS003
+C025,Water Pump,SYS003
+C026,Bevel Gears,SYS004
+C027,Center Differential,SYS004
+C028,Clutch Cable,SYS004
+C029,Clutch Slave Cylinder,SYS004
+C030,Differential,SYS004
+C031,Live Axle,SYS004
+C032,Rigid Axle,SYS004
+C033,Slushbox,SYS004
+C034,Universal Joint,SYS004
+C035,Viscous Coupling,SYS004
+C036,Battery Replacement,SYS005
+C037,Charging System,SYS005
+C038,Check Engine Light Diagnosis,SYS005
+C039,Door Window Motor,SYS005
+C040,Door Window Regulator,SYS005
+C041,Headlamp Bulb,SYS005
+C042,Ignition Distributor Cap,SYS005
+C043,Ignition Wire Set,SYS005
+C044,Power Door Lock Actuator,SYS005
+C045,Starter Motor,SYS005
+C046,Windshield Washer Pump,SYS005
+C047,Wiper Motor,SYS005
+C048,Canister Purge Valve,SYS006
+C049,Catalytic Converter,SYS006
+C050,Charcoal Canister,SYS006
+C051,Exhaust Manifold,SYS006
+C052,Exhaust Manifold Gasket,SYS006
+C053,Fuel Tank Pressure Sensor,SYS006
+C054,Knock Sensor,SYS006
+C055,M.A.P. Sensor,SYS006
+C056,Oxygen Sensor,SYS006
+C057,Balance Shaft,SYS007
+C058,Boost Pressure,SYS007
+C059,Diesel Injection Pump,SYS007
+C060,Diesel Glow Plug,SYS007
+C061,Engine Mounts,SYS007
+C062,Exhaust Valve,SYS007
+C063,Fuel Injector,SYS007
+C064,Idle Air Control Valve,SYS007
+C065,Intake Valve,SYS007
+C066,Oil Pump,SYS007
+C067,Piston Rings,SYS007
+C068,Timing Belt,SYS007
+C069,Valve Cover Gasket,SYS007
+C070,Fan Belt,SYS007
+C071,Horn,SYS005
+C072,Battery Charging,SYS005
+C073,Engine Belt,SYS007
+C074,Steering Noise,SYS008
+C075,Shaft and Tires,SYS004
+C076,Air Filter,SYS009
+C077,Engine Control Unit (ECU),SYS009
+C078,Engine Oil,SYS009
+C079,Fuel Filter,SYS009
+C080,PCV Valve,SYS009
+C081,Throttle Body,SYS009
+C082,Fuel Injector,SYS010
+C083,Fuel Pressure Regulator,SYS010
+C084,Fuel Pump,SYS010
+C085,Fuel Tank,SYS010
+C086,Throttle Position Sensor,SYS010
+C087,Brake Fluid,SYS011
+C088,Coolant Reservoir,SYS011
+C089,Power Steering Fluid,SYS011
+C090,Radiator,SYS011
+C091,Windshield Washer Fluid,SYS011
+C092,Clutch Master Cylinder,SYS012
+C093,Torque Converter,SYS012
+C094,Transmission Fluid,SYS012
+C095,Transmission Filter,SYS012
+C096,Transmission Solenoid,SYS012
+C097,Wheel Bearing,SYS013
+C098,Tire Pressure Monitoring System (TPMS),SYS013
+C099,Wheel Hub,SYS013

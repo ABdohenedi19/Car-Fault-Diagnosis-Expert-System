@@ -1,0 +1,397 @@
+﻿Result_ID,Result_Name,Procedure_ID
+R001,Blown,D001
+R002,Intact,D001
+R003,Faulty wiring,D002
+R004,Good wiring,D002
+R005,Loose connections,D003
+R006,Secure connections,D003
+R007,Dirty/damaged,D004
+R008,Clean/intact,D004
+R009,Leaking,D005
+R010,Intact,D005
+R011,Low vacuum pressure,D006
+R012,Normal vacuum pressure,D006
+R013,Leaking fluid,D007
+R014,No leaks,D007
+R015,Stuck piston,D008
+R016,Free-moving piston,D008
+R017,Cracked/leaking hose,D009
+R018,Intact hose,D009
+R019,Failed pressure test,D010
+R020,Passes pressure test,D010
+R021,Low fluid level,D011
+R022,Normal fluid level,D011
+R023,Leaking/damaged,D012
+R024,Intact,D012
+R025,Worn pads,D013
+R026,Sufficient thickness pads,D013
+R027,Worn/damaged pads,D014
+R028,Good condition pads,D014
+R029,Thin rotor,D015
+R030,Sufficient thickness rotor,D015
+R031,Scored/warped rotor,D016
+R032,Smooth rotor,D016
+R033,Worn shoes,D017
+R034,Good condition shoes,D017
+R035,Scored/cracked drum,D018
+R036,Smooth drum,D018
+R037,Clutch not engaging,D019
+R038,Clutch engages properly,D019
+R039,Leaking/damaged compressor,D020
+R040,Intact compressor,D020
+R041,Debris/blockage present,D021
+R042,Clean/clear condenser,D021
+R043,Leaking condenser,D022
+R044,No leaks,D022
+R045,Mold/mildew present,D023
+R046,Clean evaporator,D023
+R047,Faulty sensor,D024
+R048,Good sensor,D024
+R049,Low pressure,D025
+R050,Normal pressure,D025
+R051,Leaking system,D026
+R052,No leaks,D026
+R053,Error codes present,D027
+R054,No error codes,D027
+R055,Component failure,D028
+R056,Components working properly,D028
+R057,Dirty/clogged filter,D029
+R058,Clean/new filter,D029
+R059,Debris in intake,D030
+R060,Clear intake,D030
+R061,Motor not running,D031
+R062,Motor running properly,D031
+R063,Debris/damage present,D032
+R064,Clean/intact motor,D032
+R065,Resistor failure,D033
+R066,Resistor working properly,D033
+R067,Overheated/burned resistor,D034
+R068,Good condition resistor,D034
+R069,Low/dirty coolant,D035
+R070,Sufficient/clean coolant,D035
+R071,Leaking radiator/hoses,D036
+R072,No leaks,D036
+R073,Leaking system,D037
+R074,No leaks detected,D037
+R075,Leaking component found,D038
+R076,Components are intact,D038
+R077,Blocked/damaged radiator,D039
+R078,Clear/intact radiator,D039
+R079,Faulty thermostat,D040
+R080,Thermostat functioning properly,D040
+R081,Leaking heater core,D041
+R082,No leaks detected,D041
+R083,Restricted flow,D042
+R084,Good coolant flow,D042
+R085,Loose/damaged connections,D043
+R086,Secure/intact connections,D043
+R087,Leaking hose detected,D044
+R088,No leaks found,D044
+R089,Fan not spinning,D045
+R090,Fan operates correctly,D045
+R091,Faulty motor/relay,D046
+R092,Motor/relay functioning properly,D046
+R093,Damaged hoses found,D047
+R094,Hoses are in good condition,D047
+R095,Leaking connections,D048
+R096,No leaks detected,D048
+R097,Leaking pump,D049
+R098,No leaks detected,D049
+R099,Faulty pump,D050
+R100,Pump working correctly,D050
+R101,Worn/damaged gears,D051
+R102,Gears in good condition,D051
+R103,Low/dirty gear oil,D052
+R104,Sufficient/clean gear oil,D052
+R105,Low/dirty fluid,D053
+R106,Clean/sufficient fluid,D053
+R107,Excessive play detected,D054
+R108,No excessive play,D054
+R109,Damaged cable,D055
+R110,Intact cable,D055
+R111,Incorrect tension,D056
+R112,Correct tension,D056
+R113,Leaking cylinder,D057
+R114,No leaks detected,D057
+R115,Low/dirty fluid,D058
+R116,Sufficient/clean fluid,D058
+R117,Low/dirty fluid,D059
+R118,Clean/sufficient fluid,D059
+R119,Worn bearings,D060
+R120,Bearings in good condition,D060
+R121,Cracked/bent axle,D061
+R122,Axle is intact,D061
+R123,Worn bearings,D062
+R124,Bearings in good condition,D062
+R125,Cracked/damaged axle,D063
+R126,Axle in good condition,D063
+R127,Worn bearings,D064
+R128,Bearings in good condition,D064
+R129,Low/dirty fluid,D065
+R130,Clean/sufficient fluid,D065
+R131,Leaking transmission,D066
+R132,No leaks detected,D066
+R133,Worn/play detected,D067
+R134,Joint in good condition,D067
+R135,Misaligned driveline,D068
+R136,Properly aligned driveline,D068
+R137,Coupling failure,D069
+R138,Coupling functioning properly,D069
+R139,Low/dirty fluid,D070
+R140,Clean/sufficient fluid,D070
+R141,Low voltage,D071
+R142,Sufficient voltage,D071
+R143,Corroded terminals,D072
+R144,Clean terminals,D072
+R145,Low output,D073
+R146,Normal output,D073
+R147,Loose belt,D074
+R148,Properly tensioned belt,D074
+R149,DTCs present,D075
+R150,No DTCs,D075
+R151,Faulty sensor,D076
+R152,Sensor working properly,D076
+R153,No power,D077
+R154,Power present,D077
+R155,Damaged regulator,D078
+R156,Regulator intact,D078
+R157,Mechanism jammed,D079
+R158,Mechanism functioning,D079
+R159,Misaligned window,D080
+R160,Properly aligned window,D080
+R161,Burnt out filament,D081
+R162,Filament intact,D081
+R163,Corroded socket,D082
+R164,Clean socket,D082
+R165,Cracked/damaged cap,D083
+R166,Cap in good condition,D083
+R167,Worn rotor,D084
+R168,Rotor in good condition,D084
+R169,Broken wire,D085
+R170,Wires intact,D085
+R171,Damaged boots,D086
+R172,Intact boots,D086
+R173,No power,D087
+R174,Power present,D087
+R175,Obstructed mechanism,D088
+R176,Clear mechanism,D088
+R177,Faulty solenoid,D089
+R178,Solenoid working properly,D089
+R179,Worn brushes,D090
+R180,Brushes in good condition,D090
+R181,No power,D091
+R182,Power present,D091
+R183,Clogged/damaged pump,D092
+R184,Clean/intact pump,D092
+R185,No power,D093
+R186,Power present,D093
+R187,Worn linkage,D094
+R188,Intact linkage,D094
+R189,Valve stuck open/closed,D095
+R190,Valve operates correctly,D095
+R191,Leaking hoses,D096
+R192,No leaks,D096
+R193,Damaged converter,D097
+R194,Converter intact,D097
+R195,Low efficiency,D098
+R196,High efficiency,D098
+R197,Valve stuck open/closed,D099
+R198,Valve operates correctly,D099
+R199,Cracked/damaged canister,D100
+R200,Intact canister,D100
+R201,Cracked/leaking manifold,D101
+R202,Intact manifold,D101
+R203,Leaking gasket,D102
+R204,Good gasket,D102
+R205,Leaking gasket,D103
+R206,Good gasket,D103
+R207,Loose bolts,D104
+R208,Tight bolts,D104
+R209,Faulty sensor,D105
+R210,Sensor working properly,D105
+R211,Loose cap,D106
+R212,Sealed cap,D106
+R213,Faulty sensor,D107
+R214,Sensor working properly,D107
+R215,Misfire codes present,D108
+R216,No misfire codes,D108
+R217,Low voltage,D109
+R218,Normal voltage,D109
+R219,Leaking hose,D110
+R220,Intact hose,D110
+R221,Low voltage,D111
+R222,Normal voltage,D111
+R223,Damaged wiring,D112
+R224,Intact wiring,D112
+R225,Worn/damaged shaft,D113
+R226,Shaft in good condition,D113
+R227,Misaligned shaft,D114
+R228,Properly aligned shaft,D114
+R229,Low boost pressure,D115
+R230,Normal boost pressure,D115
+R231,Leaking/damaged intercooler,D116
+R232,Intact intercooler,D116
+R233,Low pressure,D117
+R234,Normal pressure,D117
+R235,Leaking/clogged injectors,D118
+R236,Clean/in-tolerance injectors,D118
+R237,High resistance,D119
+R238,Normal resistance,D119
+R239,Carbon buildup,D120
+R240,Clean plug,D120
+R241,Worn/damaged mounts,D121
+R242,Mounts in good condition,D121
+R243,Loose bolts,D122
+R244,Tight bolts,D122
+R245,Buildup on valve,D123
+R246,Clean valve,D123
+R247,Incorrect clearance,D124
+R248,Correct clearance,D124
+R249,Irregular spray pattern,D125
+R250,Uniform spray pattern,D125
+R251,Leaking/clogged injector,D126
+R252,Clean/in-tolerance injector,D126
+R253,Valve stuck open/closed,D127
+R254,Valve operates correctly,D127
+R255,Dirty components,D128
+R256,Clean components,D128
+R257,Buildup on valve,D129
+R258,Clean valve,D129
+R259,Incorrect clearance,D130
+R260,Correct clearance,D130
+R261,Low oil pressure,D131
+R262,Normal oil pressure,D131
+R263,Worn/damaged pump,D132
+R264,Pump in good condition,D132
+R265,Low compression,D133
+R266,Good compression,D133
+R267,Worn/damaged rings,D134
+R268,Rings in good condition,D134
+R269,Worn/damaged belt,D135
+R270,Belt in good condition,D135
+R271,Misaligned timing marks,D136
+R272,Properly aligned marks,D136
+R273,Leaking gasket,D137
+R274,Good gasket seal,D137
+R275,Loose bolts,D138
+R276,Tight bolts,D138
+R277,Cut/worn belt,D139
+R278,Belt in good condition,D139
+R279,Loose/misaligned belt,D140
+R280,Properly tensioned/aligned belt,D140
+R281,Blown fuse,D141
+R282,Fuse intact,D141
+R283,Faulty relay,D142
+R284,Relay working properly,D142
+R285,Low voltage,D143
+R286,Normal voltage,D143
+R287,Faulty alternator,D144
+R288,Alternator working correctly,D144
+R289,Cut/worn belt,D145
+R290,Belt in good condition,D145
+R291,Loose/misaligned belt,D146
+R292,Properly tensioned/aligned belt,D146
+R293,Low fluid level,D147
+R294,Sufficient fluid level,D147
+R295,Leaking pump/hoses,D148
+R296,Pump and hoses in good condition,D148
+R297,Imbalanced/misaligned shaft,D149
+R298,Properly balanced/aligned shaft,D149
+R299,Low/inappropriate pressure,D150
+R300,Correct tire pressure and condition,D150
+R301,Clogged/dirty filter,D151
+R302,Clean filter,D151
+R303,Replace filter,D152
+R304,Filter in good condition,D152
+R305,Fault codes present,D153
+R306,No fault codes,D153
+R307,Damaged harness,D154
+R308,Intact harness,D154
+R309,Low/dirty oil,D155
+R310,Clean/sufficient oil,D155
+R311,Oil leaks present,D156
+R312,No leaks detected,D156
+R313,Clogged/dirty filter,D157
+R314,Clean filter,D157
+R315,Replace filter,D158
+R316,Filter in good condition,D158
+R317,Clogged valve,D159
+R318,Valve clear,D159
+R319,Cracked hose,D160
+R320,Intact hose,D160
+R321,Buildup present,D161
+R322,Clean throttle body,D161
+R323,Faulty TPS,D162
+R324,TPS working correctly,D162
+R325,Irregular spray pattern,D163
+R326,Uniform spray pattern,D163
+R327,Leaking/clogged injector,D164
+R328,Clean/in-tolerance injector,D164
+R329,Regulator malfunction,D165
+R330,Regulator functions correctly,D165
+R331,Low/high pressure,D166
+R332,Correct pressure,D166
+R333,Low pressure,D167
+R334,Normal pressure,D167
+R335,Leaking/damaged pump,D168
+R336,Intact pump,D168
+R337,Leaking/damaged tank,D169
+R338,Tank in good condition,D169
+R339,Loose/broken cap,D170
+R340,Cap seals properly,D170
+R341,Low voltage,D171
+R342,Normal voltage,D171
+R343,Damaged/corroded wiring,D172
+R344,Intact wiring,D172
+R345,Low/dirty fluid,D173
+R346,Clean/sufficient fluid,D173
+R347,Leaking lines,D174
+R348,Lines in good condition,D174
+R349,Low coolant level,D175
+R350,Sufficient coolant level,D175
+R351,Cracked/leaking reservoir,D176
+R352,Intact reservoir,D176
+R353,Low fluid level,D177
+R354,Sufficient fluid level,D177
+R355,Leaking hoses,D178
+R356,Hoses in good condition,D178
+R357,Leaking/damaged radiator,D179
+R358,Radiator in good condition,D179
+R359,Loose/broken cap,D180
+R360,Cap seals properly,D180
+R361,Low fluid level,D181
+R362,Sufficient fluid level,D181
+R363,Faulty pump,D182
+R364,Pump operates correctly,D182
+R365,Low fluid level,D183
+R366,Sufficient fluid level,D183
+R367,Leaking cylinder,D184
+R368,Cylinder in good condition,D184
+R369,Leaking/damaged converter,D185
+R370,Converter in good condition,D185
+R371,Low/dirty fluid,D186
+R372,Clean/sufficient fluid,D186
+R373,Low/dirty fluid,D187
+R374,Clean/sufficient fluid,D187
+R375,Leaking pan/seals,D188
+R376,Pan/seals in good condition,D188
+R377,Clogged/dirty filter,D189
+R378,Clean filter,D189
+R379,Replace filter,D190
+R380,Filter in good condition,D190
+R381,Faulty solenoid,D191
+R382,Solenoid working correctly,D191
+R383,Damaged/corroded wiring,D192
+R384,Intact wiring,D192
+R385,Loose/worn bearing,D193
+R386,Bearing in good condition,D193
+R387,Damaged/corroded bearing,D194
+R388,Clean/intact bearing,D194
+R389,Low/high pressure,D195
+R390,Correct pressure,D195
+R391,Damaged/corroded sensors,D196
+R392,Clean/intact sensors,D196
+R393,Loose/worn hub,D197
+R394,Hub in good condition,D197
+R395,Worn bearings,D198
+R396,Bearings in good condition,D198

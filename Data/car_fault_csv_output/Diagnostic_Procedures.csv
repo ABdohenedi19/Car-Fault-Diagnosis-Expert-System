@@ -1,0 +1,199 @@
+﻿Procedure_ID,Procedure_Name,Component_ID
+D001,Check ABS fuse,C001
+D002,Inspect wiring to ABS module,C001
+D003,Inspect wheel speed sensor connections,C002
+D004,Check wheel speed sensor for debris or damage,C002
+D005,Check brake booster vacuum hose,C003
+D006,Test brake booster vacuum pressure,C003
+D007,Inspect brake caliper for leaks,C004
+D008,Check brake caliper piston operation,C004
+D009,Inspect brake hose for cracks or leaks,C005
+D010,Pressure test brake hose,C005
+D011,Check brake fluid level in master cylinder,C006
+D012,Inspect master cylinder for leaks or damage,C006
+D013,Check brake pad thickness,C007
+D014,Inspect brake pad condition,C007
+D015,Measure brake rotor thickness,C008
+D016,Inspect brake rotor for scoring or warping,C008
+D017,Inspect brake shoes for wear,C009
+D018,Check brake drum for scoring or cracks,C009
+D019,Check AC compressor clutch operation,C010
+D020,Inspect AC compressor for leaks or damage,C010
+D021,Inspect AC condenser for debris or blockage,C011
+D022,Check for leaks in AC condenser,C011
+D023,Inspect AC evaporator for mold or mildew buildup,C012
+D024,Check AC evaporator temperature sensor,C012
+D025,Check AC system pressure with gauge,C013
+D026,Inspect for leaks in AC system,C013
+D027,Perform AC system diagnostic scan,C014
+D028,Check AC system components for proper operation,C014
+D029,Inspect and replace cabin air filter,C015
+D030,Check for debris in cabin air intake,C015
+D031,Test blower motor operation,C016
+D032,Inspect blower motor for debris or damage,C016
+D033,Test blower motor resistor continuity,C017
+D034,Inspect resistor for overheating or burn marks,C017
+D035,Check coolant level and condition,C018
+D036,Inspect radiator and hoses for leaks,C018
+D037,Pressure test cooling system,C019
+D038,"Inspect radiator, hoses, and water pump for leaks",C019
+D039,Check radiator for blockage or damage,C020
+D040,Test thermostat operation,C020
+D041,Inspect heater core for leaks,C021
+D042,Check coolant flow through heater core,C021
+D043,Inspect heater hose connections,C022
+D044,Pressure test heater hoses,C022
+D045,Test radiator fan operation,C023
+D046,Inspect radiator fan motor and relay,C023
+D047,Inspect radiator hoses for damage,C024
+D048,Check hose connections for leaks,C024
+D049,Inspect water pump for leaks,C025
+D050,Test water pump for proper operation,C025
+D051,Inspect bevel gears for wear or damage,C026
+D052,Check gear oil level and condition,C026
+D053,Inspect center differential fluid,C027
+D054,Check for excessive play in center differential,C027
+D055,Inspect clutch cable for fraying or stretching,C028
+D056,Adjust clutch cable tension,C028
+D057,Check clutch slave cylinder for leaks,C029
+D058,Inspect clutch fluid level and condition,C029
+D059,Inspect differential fluid level and condition,C030
+D060,Check for differential bearing wear,C030
+D061,Inspect live axle for cracks or bending,C031
+D062,Check axle bearings for wear,C031
+D063,Inspect rigid axle for cracks or damage,C032
+D064,Check axle bearings for wear,C032
+D065,Check transmission fluid level and condition,C033
+D066,Inspect transmission for leaks,C033
+D067,Inspect universal joint for wear or play,C034
+D068,Check driveline alignment,C034
+D069,Test viscous coupling operation,C035
+D070,Inspect viscous coupling fluid,C035
+D071,Test battery voltage,C036
+D072,Inspect battery terminals for corrosion,C036
+D073,Test alternator output,C037
+D074,Check alternator belt tension,C037
+D075,Scan for diagnostic trouble codes (DTCs),C038
+D076,Check sensors related to DTCs,C038
+D077,Test power to window motor,C039
+D078,Inspect window regulator for damage,C039
+D079,Inspect window regulator mechanism,C040
+D080,Check window alignment in tracks,C040
+D081,Inspect headlamp bulb for filament condition,C041
+D082,Check headlamp socket for corrosion,C041
+D083,Inspect distributor cap for cracks or carbon tracks,C042
+D084,Check distributor rotor for wear,C042
+D085,Test ignition wires for continuity,C043
+D086,Inspect spark plug boots for damage,C043
+D087,Test power to door lock actuator,C044
+D088,Inspect actuator mechanism for obstruction,C044
+D089,Test starter motor solenoid,C045
+D090,Inspect starter motor brushes for wear,C045
+D091,Test power to washer pump,C046
+D092,Inspect washer pump for clogs or damage,C046
+D093,Test power to wiper motor,C047
+D094,Inspect wiper motor linkage for wear,C047
+D095,Test canister purge valve operation,C048
+D096,Check for leaks in purge valve hoses,C048
+D097,Inspect catalytic converter for physical damage,C049
+D098,Check catalytic converter efficiency,C049
+D099,Test charcoal canister purge valve,C050
+D100,Inspect canister for cracks or damage,C050
+D101,Inspect exhaust manifold for cracks or leaks,C051
+D102,Check exhaust manifold gasket for leaks,C051
+D103,Inspect exhaust manifold gasket for leaks,C052
+D104,Check exhaust manifold bolts for tightness,C052
+D105,Test fuel tank pressure sensor,C053
+D106,Check fuel tank cap for proper seal,C053
+D107,Test knock sensor operation,C054
+D108,Inspect for engine misfire codes,C054
+D109,Test M.A.P. sensor voltage,C055
+D110,Inspect M.A.P. sensor vacuum hose,C055
+D111,Test oxygen sensor voltage,C056
+D112,Inspect oxygen sensor wiring for damage,C056
+D113,Inspect balance shaft for wear or damage,C057
+D114,Check balance shaft alignment,C057
+D115,Check boost pressure with gauge,C058
+D116,Inspect intercooler for leaks or damage,C058
+D117,Test diesel injection pump pressure,C059
+D118,Inspect diesel injectors for leaks or clogs,C059
+D119,Test glow plug resistance,C060
+D120,Inspect glow plug for carbon buildup,C060
+D121,Inspect engine mounts for wear or damage,C061
+D122,Check mounting bolts for tightness,C061
+D123,Inspect exhaust valve for carbon buildup,C062
+D124,Check valve clearance,C062
+D125,Test fuel injector spray pattern,C063
+D126,Inspect injector for leaks or clogs,C063
+D127,Test IAC valve for proper operation,C064
+D128,Clean throttle body and IAC valve,C064
+D129,Inspect intake valve for carbon buildup,C065
+D130,Check valve clearance,C065
+D131,Test oil pressure with gauge,C066
+D132,Inspect oil pump for wear or damage,C066
+D133,Perform compression test,C067
+D134,Inspect piston rings for wear or damage,C067
+D135,Inspect timing belt for wear or damage,C068
+D136,Check timing marks for alignment,C068
+D137,Inspect valve cover gasket for leaks,C069
+D138,Check valve cover bolts for tightness,C069
+D139,Inspect fan belt for cuts or wear,C070
+D140,Check belt tension and alignment,C070
+D141,Check horn fuse,C071
+D142,Test horn relay for operation,C071
+D143,Test battery voltage,C072
+D144,Inspect alternator for proper operation,C072
+D145,Inspect engine belt for cuts or wear,C073
+D146,Check belt tension and alignment,C073
+D147,Inspect power steering fluid level,C074
+D148,Check power steering pump and hoses for leaks,C074
+D149,Inspect shaft for balance and alignment,C075
+D150,Check tire pressure and condition,C075
+D151,Inspect air filter for clogs or dirt,C076
+D152,Replace air filter if necessary,C076
+D153,Check ECU for fault codes,C077
+D154,Inspect ECU wiring harness for damage,C077
+D155,Check engine oil level and condition,C078
+D156,Inspect for oil leaks,C078
+D157,Inspect fuel filter for clogs or debris,C079
+D158,Replace fuel filter if necessary,C079
+D159,Inspect PCV valve for clogs,C080
+D160,Check PCV valve hose for cracks,C080
+D161,Inspect throttle body for carbon buildup,C081
+D162,Test throttle position sensor (TPS),C081
+D163,Test fuel injector spray pattern,C082
+D164,Inspect injector for leaks or clogs,C082
+D165,Test fuel pressure regulator operation,C083
+D166,Check fuel pressure at regulator,C083
+D167,Test fuel pump pressure,C084
+D168,Inspect fuel pump for leaks or damage,C084
+D169,Inspect fuel tank for leaks or damage,C085
+D170,Check fuel filler cap for seal,C085
+D171,Test throttle position sensor (TPS) voltage,C086
+D172,Inspect TPS wiring for damage or corrosion,C086
+D173,Check brake fluid level and condition,C087
+D174,Inspect brake lines for leaks,C087
+D175,Check coolant level in reservoir,C088
+D176,Inspect reservoir for cracks or leaks,C088
+D177,Check power steering fluid level,C089
+D178,Inspect power steering hoses for leaks,C089
+D179,Inspect radiator for leaks or damage,C090
+D180,Check radiator cap for proper seal,C090
+D181,Check washer fluid level,C091
+D182,Inspect washer fluid pump for operation,C091
+D183,Check clutch fluid level,C092
+D184,Inspect master cylinder for leaks,C092
+D185,Inspect torque converter for leaks or damage,C093
+D186,Check transmission fluid level and condition,C093
+D187,Check transmission fluid level and condition,C094
+D188,Inspect transmission pan and seals for leaks,C094
+D189,Inspect transmission filter for clogs or debris,C095
+D190,Replace transmission filter if necessary,C095
+D191,Test transmission solenoids for electrical continuity,C096
+D192,Inspect wiring harness for damage or corrosion,C096
+D193,Check wheel bearing for play,C097
+D194,Inspect bearing for signs of damage or corrosion,C097
+D195,Check tire pressures with gauge,C098
+D196,Inspect TPMS sensors for damage or corrosion,C098
+D197,Inspect wheel hub for play or bearing noise,C099
+D198,Check wheel bearings for wear,C099

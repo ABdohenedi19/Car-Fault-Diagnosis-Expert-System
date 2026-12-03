@@ -1,0 +1,890 @@
+﻿From_ID,From_Entity,Relationship,To_ID,To_Entity,Evidence
+SYS001,ABS System,hasComponent,C001,ABS Control Module,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C002,ABS Wheel Speed Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C003,Brake Booster,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C004,Brake Caliper,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C005,Brake Hose,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C006,Brake Master Cylinder,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C007,Brake Pad,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C008,Brake Rotor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS001,ABS System,hasComponent,C009,Brake Shoe & Drum,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C010,AC Compressor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C011,AC Condenser,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C012,AC Evaporator,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C013,AC Recharge,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C014,Air Conditioning Diagnosis,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C015,Cabin Air Filter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C016,Heater Blower Motor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS002,Air Conditioning System,hasComponent,C017,Heater Blower Motor Resistor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C018,Coolant/Antifreeze,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C019,Coolant Leak Diagnosis,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C020,Engine Cooling System,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C021,Heater Core,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C022,Heater Hose,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C023,Radiator/Cooling Fan,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C024,Radiator Hose,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS003,Cooling System,hasComponent,C025,Water Pump,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C026,Bevel Gears,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C027,Center Differential,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C028,Clutch Cable,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C029,Clutch Slave Cylinder,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C030,Differential,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C031,Live Axle,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C032,Rigid Axle,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C033,Slushbox,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C034,Universal Joint,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C035,Viscous Coupling,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C036,Battery Replacement,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C037,Charging System,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C038,Check Engine Light Diagnosis,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C039,Door Window Motor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C040,Door Window Regulator,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C041,Headlamp Bulb,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C042,Ignition Distributor Cap,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C043,Ignition Wire Set,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C044,Power Door Lock Actuator,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C045,Starter Motor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C046,Windshield Washer Pump,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C047,Wiper Motor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C048,Canister Purge Valve,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C049,Catalytic Converter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C050,Charcoal Canister,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C051,Exhaust Manifold,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C052,Exhaust Manifold Gasket,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C053,Fuel Tank Pressure Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C054,Knock Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C055,M.A.P. Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS006,Emissions System,hasComponent,C056,Oxygen Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C057,Balance Shaft,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C058,Boost Pressure,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C059,Diesel Injection Pump,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C060,Diesel Glow Plug,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C061,Engine Mounts,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C062,Exhaust Valve,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C063,Fuel Injector,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C064,Idle Air Control Valve,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C065,Intake Valve,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C066,Oil Pump,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C067,Piston Rings,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C068,Timing Belt,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C069,Valve Cover Gasket,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C070,Fan Belt,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C071,Horn,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS005,Electrical System,hasComponent,C072,Battery Charging,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS007,Engine Components,hasComponent,C073,Engine Belt,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS008,Steering,hasComponent,C074,Steering Noise,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS004,Drivetrain,hasComponent,C075,Shaft and Tires,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C076,Air Filter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C077,Engine Control Unit (ECU),Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C078,Engine Oil,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C079,Fuel Filter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C080,PCV Valve,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS009,Engine Compartment,hasComponent,C081,Throttle Body,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS010,Fuel System,hasComponent,C082,Fuel Injector,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS010,Fuel System,hasComponent,C083,Fuel Pressure Regulator,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS010,Fuel System,hasComponent,C084,Fuel Pump,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS010,Fuel System,hasComponent,C085,Fuel Tank,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS010,Fuel System,hasComponent,C086,Throttle Position Sensor,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS011,Liquid Systems,hasComponent,C087,Brake Fluid,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS011,Liquid Systems,hasComponent,C088,Coolant Reservoir,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS011,Liquid Systems,hasComponent,C089,Power Steering Fluid,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS011,Liquid Systems,hasComponent,C090,Radiator,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS011,Liquid Systems,hasComponent,C091,Windshield Washer Fluid,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS012,Transmission,hasComponent,C092,Clutch Master Cylinder,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS012,Transmission,hasComponent,C093,Torque Converter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS012,Transmission,hasComponent,C094,Transmission Fluid,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS012,Transmission,hasComponent,C095,Transmission Filter,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS012,Transmission,hasComponent,C096,Transmission Solenoid,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS013,Wheels & Tires,hasComponent,C097,Wheel Bearing,Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS013,Wheels & Tires,hasComponent,C098,Tire Pressure Monitoring System (TPMS),Direct: Components.System_ID references Vehicle_Systems.System_ID
+SYS013,Wheels & Tires,hasComponent,C099,Wheel Hub,Direct: Components.System_ID references Vehicle_Systems.System_ID
+C001,ABS Control Module,hasSymptom,SY001,ABS warning light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C001,ABS Control Module,hasSymptom,SY002,Brake pedal pulsation,Direct: Symptoms.Component_ID references Components.Component_ID
+C002,ABS Wheel Speed Sensor,hasSymptom,SY003,ABS light stays on,Direct: Symptoms.Component_ID references Components.Component_ID
+C002,ABS Wheel Speed Sensor,hasSymptom,SY004,Erratic speedometer,Direct: Symptoms.Component_ID references Components.Component_ID
+C003,Brake Booster,hasSymptom,SY005,Spongy brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C003,Brake Booster,hasSymptom,SY006,Hard brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C004,Brake Caliper,hasSymptom,SY007,Brake pulling to one side,Direct: Symptoms.Component_ID references Components.Component_ID
+C004,Brake Caliper,hasSymptom,SY008,Brake dragging,Direct: Symptoms.Component_ID references Components.Component_ID
+C005,Brake Hose,hasSymptom,SY009,Brake fluid leak,Direct: Symptoms.Component_ID references Components.Component_ID
+C005,Brake Hose,hasSymptom,SY010,Soft brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C006,Brake Master Cylinder,hasSymptom,SY011,Spongy brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C006,Brake Master Cylinder,hasSymptom,SY012,Brake fluid leaks,Direct: Symptoms.Component_ID references Components.Component_ID
+C007,Brake Pad,hasSymptom,SY013,Squealing brakes,Direct: Symptoms.Component_ID references Components.Component_ID
+C007,Brake Pad,hasSymptom,SY014,Brake pedal pulsation,Direct: Symptoms.Component_ID references Components.Component_ID
+C008,Brake Rotor,hasSymptom,SY015,Brake pedal pulsation,Direct: Symptoms.Component_ID references Components.Component_ID
+C008,Brake Rotor,hasSymptom,SY016,Steering wheel vibration,Direct: Symptoms.Component_ID references Components.Component_ID
+C009,Brake Shoe & Drum,hasSymptom,SY017,Spongy brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C009,Brake Shoe & Drum,hasSymptom,SY018,Brake dragging,Direct: Symptoms.Component_ID references Components.Component_ID
+C010,AC Compressor,hasSymptom,SY019,No cold air from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C010,AC Compressor,hasSymptom,SY020,Loud noise when AC is on,Direct: Symptoms.Component_ID references Components.Component_ID
+C011,AC Condenser,hasSymptom,SY021,Warm air from AC vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C011,AC Condenser,hasSymptom,SY022,AC system not cooling,Direct: Symptoms.Component_ID references Components.Component_ID
+C012,AC Evaporator,hasSymptom,SY023,Musty odor from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C012,AC Evaporator,hasSymptom,SY024,Weak airflow from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C013,AC Recharge,hasSymptom,SY025,Warm air from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C013,AC Recharge,hasSymptom,SY026,Low AC system pressure,Direct: Symptoms.Component_ID references Components.Component_ID
+C014,Air Conditioning Diagnosis,hasSymptom,SY027,AC system not working,Direct: Symptoms.Component_ID references Components.Component_ID
+C014,Air Conditioning Diagnosis,hasSymptom,SY028,Unusual noise from AC system,Direct: Symptoms.Component_ID references Components.Component_ID
+C015,Cabin Air Filter,hasSymptom,SY029,Musty odor from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C015,Cabin Air Filter,hasSymptom,SY030,Reduced airflow from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C016,Heater Blower Motor,hasSymptom,SY031,No air from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C016,Heater Blower Motor,hasSymptom,SY032,Loud noise from HVAC system,Direct: Symptoms.Component_ID references Components.Component_ID
+C017,Heater Blower Motor Resistor,hasSymptom,SY033,HVAC fan speed erratic,Direct: Symptoms.Component_ID references Components.Component_ID
+C017,Heater Blower Motor Resistor,hasSymptom,SY034,HVAC fan only works on certain settings,Direct: Symptoms.Component_ID references Components.Component_ID
+C018,Coolant/Antifreeze,hasSymptom,SY035,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C018,Coolant/Antifreeze,hasSymptom,SY036,Coolant leaks under the vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C019,Coolant Leak Diagnosis,hasSymptom,SY037,Visible coolant puddle under vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C019,Coolant Leak Diagnosis,hasSymptom,SY038,Coolant odor in cabin,Direct: Symptoms.Component_ID references Components.Component_ID
+C020,Engine Cooling System,hasSymptom,SY039,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C020,Engine Cooling System,hasSymptom,SY040,Temperature gauge in red zone,Direct: Symptoms.Component_ID references Components.Component_ID
+C021,Heater Core,hasSymptom,SY041,No heat from vents,Direct: Symptoms.Component_ID references Components.Component_ID
+C021,Heater Core,hasSymptom,SY042,Sweet smell in cabin,Direct: Symptoms.Component_ID references Components.Component_ID
+C022,Heater Hose,hasSymptom,SY043,Coolant odor in cabin,Direct: Symptoms.Component_ID references Components.Component_ID
+C022,Heater Hose,hasSymptom,SY044,Visible coolant leak under vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C023,Radiator/Cooling Fan,hasSymptom,SY045,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C023,Radiator/Cooling Fan,hasSymptom,SY046,AC not cooling at idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C024,Radiator Hose,hasSymptom,SY047,Coolant leak under vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C024,Radiator Hose,hasSymptom,SY048,Visible wear/cracks on hoses,Direct: Symptoms.Component_ID references Components.Component_ID
+C025,Water Pump,hasSymptom,SY049,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C025,Water Pump,hasSymptom,SY050,Coolant leak near front of engine,Direct: Symptoms.Component_ID references Components.Component_ID
+C026,Bevel Gears,hasSymptom,SY051,Whining noise from drivetrain,Direct: Symptoms.Component_ID references Components.Component_ID
+C026,Bevel Gears,hasSymptom,SY052,Difficulty shifting gears,Direct: Symptoms.Component_ID references Components.Component_ID
+C027,Center Differential,hasSymptom,SY053,Vehicle binding on turns,Direct: Symptoms.Component_ID references Components.Component_ID
+C027,Center Differential,hasSymptom,SY054,Noise from drivetrain while turning,Direct: Symptoms.Component_ID references Components.Component_ID
+C028,Clutch Cable,hasSymptom,SY055,Clutch pedal feels loose,Direct: Symptoms.Component_ID references Components.Component_ID
+C028,Clutch Cable,hasSymptom,SY056,Difficulty engaging gears,Direct: Symptoms.Component_ID references Components.Component_ID
+C029,Clutch Slave Cylinder,hasSymptom,SY057,Clutch pedal feels spongy,Direct: Symptoms.Component_ID references Components.Component_ID
+C029,Clutch Slave Cylinder,hasSymptom,SY058,Fluid leak near clutch pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C030,Differential,hasSymptom,SY059,Whining noise from rear end,Direct: Symptoms.Component_ID references Components.Component_ID
+C030,Differential,hasSymptom,SY060,Vehicle vibration at high speeds,Direct: Symptoms.Component_ID references Components.Component_ID
+C031,Live Axle,hasSymptom,SY061,Axle noise while turning,Direct: Symptoms.Component_ID references Components.Component_ID
+C031,Live Axle,hasSymptom,SY062,Vehicle leans to one side,Direct: Symptoms.Component_ID references Components.Component_ID
+C032,Rigid Axle,hasSymptom,SY063,Vehicle bounces over bumps,Direct: Symptoms.Component_ID references Components.Component_ID
+C032,Rigid Axle,hasSymptom,SY064,Loud noise from rear axle,Direct: Symptoms.Component_ID references Components.Component_ID
+C033,Slushbox,hasSymptom,SY065,Transmission slipping,Direct: Symptoms.Component_ID references Components.Component_ID
+C033,Slushbox,hasSymptom,SY066,Delay in gear engagement,Direct: Symptoms.Component_ID references Components.Component_ID
+C034,Universal Joint,hasSymptom,SY067,Driveline vibration,Direct: Symptoms.Component_ID references Components.Component_ID
+C034,Universal Joint,hasSymptom,SY068,Clunking noise when shifting,Direct: Symptoms.Component_ID references Components.Component_ID
+C035,Viscous Coupling,hasSymptom,SY069,Vehicle binding during turns,Direct: Symptoms.Component_ID references Components.Component_ID
+C035,Viscous Coupling,hasSymptom,SY070,Noise from drivetrain while turning,Direct: Symptoms.Component_ID references Components.Component_ID
+C036,Battery Replacement,hasSymptom,SY071,Engine cranks slowly,Direct: Symptoms.Component_ID references Components.Component_ID
+C036,Battery Replacement,hasSymptom,SY072,Clicking sound when starting,Direct: Symptoms.Component_ID references Components.Component_ID
+C037,Charging System,hasSymptom,SY073,Battery warning light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C037,Charging System,hasSymptom,SY074,Dim headlights,Direct: Symptoms.Component_ID references Components.Component_ID
+C038,Check Engine Light Diagnosis,hasSymptom,SY075,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C038,Check Engine Light Diagnosis,hasSymptom,SY076,Poor engine performance,Direct: Symptoms.Component_ID references Components.Component_ID
+C039,Door Window Motor,hasSymptom,SY077,Window does not move,Direct: Symptoms.Component_ID references Components.Component_ID
+C039,Door Window Motor,hasSymptom,SY078,Window moves intermittently,Direct: Symptoms.Component_ID references Components.Component_ID
+C040,Door Window Regulator,hasSymptom,SY079,Window off track,Direct: Symptoms.Component_ID references Components.Component_ID
+C040,Door Window Regulator,hasSymptom,SY080,Window stuck in one position,Direct: Symptoms.Component_ID references Components.Component_ID
+C041,Headlamp Bulb,hasSymptom,SY081,Headlight not working,Direct: Symptoms.Component_ID references Components.Component_ID
+C041,Headlamp Bulb,hasSymptom,SY082,Dim headlight,Direct: Symptoms.Component_ID references Components.Component_ID
+C042,Ignition Distributor Cap,hasSymptom,SY083,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C042,Ignition Distributor Cap,hasSymptom,SY084,Difficulty starting engine,Direct: Symptoms.Component_ID references Components.Component_ID
+C043,Ignition Wire Set,hasSymptom,SY085,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C043,Ignition Wire Set,hasSymptom,SY086,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C044,Power Door Lock Actuator,hasSymptom,SY087,Door lock not responding,Direct: Symptoms.Component_ID references Components.Component_ID
+C044,Power Door Lock Actuator,hasSymptom,SY088,Clicking sound from door,Direct: Symptoms.Component_ID references Components.Component_ID
+C045,Starter Motor,hasSymptom,SY089,Engine does not crank,Direct: Symptoms.Component_ID references Components.Component_ID
+C045,Starter Motor,hasSymptom,SY090,Clicking sound when key is turned,Direct: Symptoms.Component_ID references Components.Component_ID
+C046,Windshield Washer Pump,hasSymptom,SY091,No washer fluid spray,Direct: Symptoms.Component_ID references Components.Component_ID
+C046,Windshield Washer Pump,hasSymptom,SY092,Weak washer fluid spray,Direct: Symptoms.Component_ID references Components.Component_ID
+C047,Wiper Motor,hasSymptom,SY093,Wipers not working,Direct: Symptoms.Component_ID references Components.Component_ID
+C047,Wiper Motor,hasSymptom,SY094,Wipers operate intermittently,Direct: Symptoms.Component_ID references Components.Component_ID
+C048,Canister Purge Valve,hasSymptom,SY095,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C048,Canister Purge Valve,hasSymptom,SY096,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C049,Catalytic Converter,hasSymptom,SY097,Rotten egg smell from exhaust,Direct: Symptoms.Component_ID references Components.Component_ID
+C049,Catalytic Converter,hasSymptom,SY098,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C050,Charcoal Canister,hasSymptom,SY099,Fuel odor from vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C050,Charcoal Canister,hasSymptom,SY100,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C051,Exhaust Manifold,hasSymptom,SY101,Loud exhaust noise,Direct: Symptoms.Component_ID references Components.Component_ID
+C051,Exhaust Manifold,hasSymptom,SY102,Exhaust smell in cabin,Direct: Symptoms.Component_ID references Components.Component_ID
+C052,Exhaust Manifold Gasket,hasSymptom,SY103,Loud exhaust noise,Direct: Symptoms.Component_ID references Components.Component_ID
+C052,Exhaust Manifold Gasket,hasSymptom,SY104,Visible exhaust leaks,Direct: Symptoms.Component_ID references Components.Component_ID
+C053,Fuel Tank Pressure Sensor,hasSymptom,SY105,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C053,Fuel Tank Pressure Sensor,hasSymptom,SY106,Gas cap warning light,Direct: Symptoms.Component_ID references Components.Component_ID
+C054,Knock Sensor,hasSymptom,SY107,Engine knocking/pinging,Direct: Symptoms.Component_ID references Components.Component_ID
+C054,Knock Sensor,hasSymptom,SY108,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C055,M.A.P. Sensor,hasSymptom,SY109,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C055,M.A.P. Sensor,hasSymptom,SY110,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C056,Oxygen Sensor,hasSymptom,SY111,Check engine light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C056,Oxygen Sensor,hasSymptom,SY112,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C057,Balance Shaft,hasSymptom,SY113,Engine vibration,Direct: Symptoms.Component_ID references Components.Component_ID
+C057,Balance Shaft,hasSymptom,SY114,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C058,Boost Pressure,hasSymptom,SY115,Loss of power,Direct: Symptoms.Component_ID references Components.Component_ID
+C058,Boost Pressure,hasSymptom,SY116,Turbo lag,Direct: Symptoms.Component_ID references Components.Component_ID
+C059,Diesel Injection Pump,hasSymptom,SY117,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C059,Diesel Injection Pump,hasSymptom,SY118,Black smoke from exhaust,Direct: Symptoms.Component_ID references Components.Component_ID
+C060,Diesel Glow Plug,hasSymptom,SY119,Hard starting in cold weather,Direct: Symptoms.Component_ID references Components.Component_ID
+C060,Diesel Glow Plug,hasSymptom,SY120,Glow plug indicator light stays on,Direct: Symptoms.Component_ID references Components.Component_ID
+C061,Engine Mounts,hasSymptom,SY121,Excessive engine movement,Direct: Symptoms.Component_ID references Components.Component_ID
+C061,Engine Mounts,hasSymptom,SY122,Clunking noise when accelerating,Direct: Symptoms.Component_ID references Components.Component_ID
+C062,Exhaust Valve,hasSymptom,SY123,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C062,Exhaust Valve,hasSymptom,SY124,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C063,Fuel Injector,hasSymptom,SY125,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C063,Fuel Injector,hasSymptom,SY126,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C064,Idle Air Control Valve,hasSymptom,SY127,Erratic idle speed,Direct: Symptoms.Component_ID references Components.Component_ID
+C064,Idle Air Control Valve,hasSymptom,SY128,Stalling at idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C065,Intake Valve,hasSymptom,SY129,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C065,Intake Valve,hasSymptom,SY130,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C066,Oil Pump,hasSymptom,SY131,Low oil pressure warning light,Direct: Symptoms.Component_ID references Components.Component_ID
+C066,Oil Pump,hasSymptom,SY132,Engine knocking noise,Direct: Symptoms.Component_ID references Components.Component_ID
+C067,Piston Rings,hasSymptom,SY133,Blue smoke from exhaust,Direct: Symptoms.Component_ID references Components.Component_ID
+C067,Piston Rings,hasSymptom,SY134,Loss of engine power,Direct: Symptoms.Component_ID references Components.Component_ID
+C068,Timing Belt,hasSymptom,SY135,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C068,Timing Belt,hasSymptom,SY136,Engine won't start,Direct: Symptoms.Component_ID references Components.Component_ID
+C069,Valve Cover Gasket,hasSymptom,SY137,Oil leak around valve cover,Direct: Symptoms.Component_ID references Components.Component_ID
+C069,Valve Cover Gasket,hasSymptom,SY138,Burning oil smell from engine bay,Direct: Symptoms.Component_ID references Components.Component_ID
+C070,Fan Belt,hasSymptom,SY139,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C070,Fan Belt,hasSymptom,SY140,Squealing noise from engine bay,Direct: Symptoms.Component_ID references Components.Component_ID
+C071,Horn,hasSymptom,SY141,No sound when horn button pressed,Direct: Symptoms.Component_ID references Components.Component_ID
+C072,Battery Charging,hasSymptom,SY142,Battery warning light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C072,Battery Charging,hasSymptom,SY143,Low voltage,Direct: Symptoms.Component_ID references Components.Component_ID
+C073,Engine Belt,hasSymptom,SY144,Engine performance issues,Direct: Symptoms.Component_ID references Components.Component_ID
+C073,Engine Belt,hasSymptom,SY145,Squealing noise from engine bay,Direct: Symptoms.Component_ID references Components.Component_ID
+C074,Steering Noise,hasSymptom,SY146,Noise when turning steering wheel,Direct: Symptoms.Component_ID references Components.Component_ID
+C075,Shaft and Tires,hasSymptom,SY147,Uneven tire wear,Direct: Symptoms.Component_ID references Components.Component_ID
+C075,Shaft and Tires,hasSymptom,SY148,Vibration while driving,Direct: Symptoms.Component_ID references Components.Component_ID
+C076,Air Filter,hasSymptom,SY149,Decreased engine performance,Direct: Symptoms.Component_ID references Components.Component_ID
+C076,Air Filter,hasSymptom,SY150,Black smoke from exhaust,Direct: Symptoms.Component_ID references Components.Component_ID
+C077,Engine Control Unit (ECU),hasSymptom,SY151,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C077,Engine Control Unit (ECU),hasSymptom,SY152,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C078,Engine Oil,hasSymptom,SY153,Low oil pressure warning light,Direct: Symptoms.Component_ID references Components.Component_ID
+C078,Engine Oil,hasSymptom,SY154,Loud engine noise,Direct: Symptoms.Component_ID references Components.Component_ID
+C079,Fuel Filter,hasSymptom,SY155,Engine stalls at high speeds,Direct: Symptoms.Component_ID references Components.Component_ID
+C079,Fuel Filter,hasSymptom,SY156,Poor acceleration,Direct: Symptoms.Component_ID references Components.Component_ID
+C080,PCV Valve,hasSymptom,SY157,Oil leaks,Direct: Symptoms.Component_ID references Components.Component_ID
+C080,PCV Valve,hasSymptom,SY158,Rough idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C081,Throttle Body,hasSymptom,SY159,Poor acceleration,Direct: Symptoms.Component_ID references Components.Component_ID
+C081,Throttle Body,hasSymptom,SY160,Stalling at idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C082,Fuel Injector,hasSymptom,SY161,Engine misfires,Direct: Symptoms.Component_ID references Components.Component_ID
+C082,Fuel Injector,hasSymptom,SY162,Poor fuel economy,Direct: Symptoms.Component_ID references Components.Component_ID
+C083,Fuel Pressure Regulator,hasSymptom,SY163,Engine stalls,Direct: Symptoms.Component_ID references Components.Component_ID
+C083,Fuel Pressure Regulator,hasSymptom,SY164,Black smoke from exhaust,Direct: Symptoms.Component_ID references Components.Component_ID
+C084,Fuel Pump,hasSymptom,SY165,Engine sputters at high speeds,Direct: Symptoms.Component_ID references Components.Component_ID
+C084,Fuel Pump,hasSymptom,SY166,Loss of power,Direct: Symptoms.Component_ID references Components.Component_ID
+C085,Fuel Tank,hasSymptom,SY167,Fuel odor inside vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C085,Fuel Tank,hasSymptom,SY168,Visible fuel leak under vehicle,Direct: Symptoms.Component_ID references Components.Component_ID
+C086,Throttle Position Sensor,hasSymptom,SY169,Engine hesitates on acceleration,Direct: Symptoms.Component_ID references Components.Component_ID
+C086,Throttle Position Sensor,hasSymptom,SY170,Stalling at idle,Direct: Symptoms.Component_ID references Components.Component_ID
+C087,Brake Fluid,hasSymptom,SY171,Soft brake pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C087,Brake Fluid,hasSymptom,SY172,Brake warning light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C088,Coolant Reservoir,hasSymptom,SY173,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C088,Coolant Reservoir,hasSymptom,SY174,Low coolant warning light,Direct: Symptoms.Component_ID references Components.Component_ID
+C089,Power Steering Fluid,hasSymptom,SY175,Whining noise when turning,Direct: Symptoms.Component_ID references Components.Component_ID
+C089,Power Steering Fluid,hasSymptom,SY176,Stiff steering wheel,Direct: Symptoms.Component_ID references Components.Component_ID
+C090,Radiator,hasSymptom,SY177,Engine overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C090,Radiator,hasSymptom,SY178,Coolant leak,Direct: Symptoms.Component_ID references Components.Component_ID
+C091,Windshield Washer Fluid,hasSymptom,SY179,No washer fluid spray,Direct: Symptoms.Component_ID references Components.Component_ID
+C091,Windshield Washer Fluid,hasSymptom,SY180,Weak washer fluid spray,Direct: Symptoms.Component_ID references Components.Component_ID
+C092,Clutch Master Cylinder,hasSymptom,SY181,Soft clutch pedal,Direct: Symptoms.Component_ID references Components.Component_ID
+C092,Clutch Master Cylinder,hasSymptom,SY182,Clutch slipping,Direct: Symptoms.Component_ID references Components.Component_ID
+C093,Torque Converter,hasSymptom,SY183,Slipping gears,Direct: Symptoms.Component_ID references Components.Component_ID
+C093,Torque Converter,hasSymptom,SY184,Shuddering during acceleration,Direct: Symptoms.Component_ID references Components.Component_ID
+C094,Transmission Fluid,hasSymptom,SY185,Gears slipping,Direct: Symptoms.Component_ID references Components.Component_ID
+C094,Transmission Fluid,hasSymptom,SY186,Transmission overheating,Direct: Symptoms.Component_ID references Components.Component_ID
+C095,Transmission Filter,hasSymptom,SY187,Delayed shifting,Direct: Symptoms.Component_ID references Components.Component_ID
+C095,Transmission Filter,hasSymptom,SY188,Transmission slipping,Direct: Symptoms.Component_ID references Components.Component_ID
+C096,Transmission Solenoid,hasSymptom,SY189,Erratic shifting,Direct: Symptoms.Component_ID references Components.Component_ID
+C096,Transmission Solenoid,hasSymptom,SY190,Transmission won't shift gears,Direct: Symptoms.Component_ID references Components.Component_ID
+C097,Wheel Bearing,hasSymptom,SY191,Grinding noise from wheels,Direct: Symptoms.Component_ID references Components.Component_ID
+C097,Wheel Bearing,hasSymptom,SY192,Uneven tire wear,Direct: Symptoms.Component_ID references Components.Component_ID
+C098,Tire Pressure Monitoring System (TPMS),hasSymptom,SY193,TPMS warning light on,Direct: Symptoms.Component_ID references Components.Component_ID
+C098,Tire Pressure Monitoring System (TPMS),hasSymptom,SY194,Low tire pressure,Direct: Symptoms.Component_ID references Components.Component_ID
+C099,Wheel Hub,hasSymptom,SY195,Clicking or popping noise when turning,Direct: Symptoms.Component_ID references Components.Component_ID
+C099,Wheel Hub,hasSymptom,SY196,Wheel wobbling,Direct: Symptoms.Component_ID references Components.Component_ID
+C001,ABS Control Module,hasDiagnosticProcedure,D001,Check ABS fuse,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C001,ABS Control Module,hasDiagnosticProcedure,D002,Inspect wiring to ABS module,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C002,ABS Wheel Speed Sensor,hasDiagnosticProcedure,D003,Inspect wheel speed sensor connections,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C002,ABS Wheel Speed Sensor,hasDiagnosticProcedure,D004,Check wheel speed sensor for debris or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C003,Brake Booster,hasDiagnosticProcedure,D005,Check brake booster vacuum hose,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C003,Brake Booster,hasDiagnosticProcedure,D006,Test brake booster vacuum pressure,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C004,Brake Caliper,hasDiagnosticProcedure,D007,Inspect brake caliper for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C004,Brake Caliper,hasDiagnosticProcedure,D008,Check brake caliper piston operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C005,Brake Hose,hasDiagnosticProcedure,D009,Inspect brake hose for cracks or leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C005,Brake Hose,hasDiagnosticProcedure,D010,Pressure test brake hose,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C006,Brake Master Cylinder,hasDiagnosticProcedure,D011,Check brake fluid level in master cylinder,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C006,Brake Master Cylinder,hasDiagnosticProcedure,D012,Inspect master cylinder for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C007,Brake Pad,hasDiagnosticProcedure,D013,Check brake pad thickness,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C007,Brake Pad,hasDiagnosticProcedure,D014,Inspect brake pad condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C008,Brake Rotor,hasDiagnosticProcedure,D015,Measure brake rotor thickness,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C008,Brake Rotor,hasDiagnosticProcedure,D016,Inspect brake rotor for scoring or warping,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C009,Brake Shoe & Drum,hasDiagnosticProcedure,D017,Inspect brake shoes for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C009,Brake Shoe & Drum,hasDiagnosticProcedure,D018,Check brake drum for scoring or cracks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C010,AC Compressor,hasDiagnosticProcedure,D019,Check AC compressor clutch operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C010,AC Compressor,hasDiagnosticProcedure,D020,Inspect AC compressor for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C011,AC Condenser,hasDiagnosticProcedure,D021,Inspect AC condenser for debris or blockage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C011,AC Condenser,hasDiagnosticProcedure,D022,Check for leaks in AC condenser,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C012,AC Evaporator,hasDiagnosticProcedure,D023,Inspect AC evaporator for mold or mildew buildup,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C012,AC Evaporator,hasDiagnosticProcedure,D024,Check AC evaporator temperature sensor,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C013,AC Recharge,hasDiagnosticProcedure,D025,Check AC system pressure with gauge,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C013,AC Recharge,hasDiagnosticProcedure,D026,Inspect for leaks in AC system,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C014,Air Conditioning Diagnosis,hasDiagnosticProcedure,D027,Perform AC system diagnostic scan,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C014,Air Conditioning Diagnosis,hasDiagnosticProcedure,D028,Check AC system components for proper operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C015,Cabin Air Filter,hasDiagnosticProcedure,D029,Inspect and replace cabin air filter,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C015,Cabin Air Filter,hasDiagnosticProcedure,D030,Check for debris in cabin air intake,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C016,Heater Blower Motor,hasDiagnosticProcedure,D031,Test blower motor operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C016,Heater Blower Motor,hasDiagnosticProcedure,D032,Inspect blower motor for debris or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C017,Heater Blower Motor Resistor,hasDiagnosticProcedure,D033,Test blower motor resistor continuity,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C017,Heater Blower Motor Resistor,hasDiagnosticProcedure,D034,Inspect resistor for overheating or burn marks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C018,Coolant/Antifreeze,hasDiagnosticProcedure,D035,Check coolant level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C018,Coolant/Antifreeze,hasDiagnosticProcedure,D036,Inspect radiator and hoses for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C019,Coolant Leak Diagnosis,hasDiagnosticProcedure,D037,Pressure test cooling system,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C019,Coolant Leak Diagnosis,hasDiagnosticProcedure,D038,"Inspect radiator, hoses, and water pump for leaks",Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C020,Engine Cooling System,hasDiagnosticProcedure,D039,Check radiator for blockage or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C020,Engine Cooling System,hasDiagnosticProcedure,D040,Test thermostat operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C021,Heater Core,hasDiagnosticProcedure,D041,Inspect heater core for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C021,Heater Core,hasDiagnosticProcedure,D042,Check coolant flow through heater core,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C022,Heater Hose,hasDiagnosticProcedure,D043,Inspect heater hose connections,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C022,Heater Hose,hasDiagnosticProcedure,D044,Pressure test heater hoses,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C023,Radiator/Cooling Fan,hasDiagnosticProcedure,D045,Test radiator fan operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C023,Radiator/Cooling Fan,hasDiagnosticProcedure,D046,Inspect radiator fan motor and relay,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C024,Radiator Hose,hasDiagnosticProcedure,D047,Inspect radiator hoses for damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C024,Radiator Hose,hasDiagnosticProcedure,D048,Check hose connections for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C025,Water Pump,hasDiagnosticProcedure,D049,Inspect water pump for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C025,Water Pump,hasDiagnosticProcedure,D050,Test water pump for proper operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C026,Bevel Gears,hasDiagnosticProcedure,D051,Inspect bevel gears for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C026,Bevel Gears,hasDiagnosticProcedure,D052,Check gear oil level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C027,Center Differential,hasDiagnosticProcedure,D053,Inspect center differential fluid,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C027,Center Differential,hasDiagnosticProcedure,D054,Check for excessive play in center differential,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C028,Clutch Cable,hasDiagnosticProcedure,D055,Inspect clutch cable for fraying or stretching,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C028,Clutch Cable,hasDiagnosticProcedure,D056,Adjust clutch cable tension,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C029,Clutch Slave Cylinder,hasDiagnosticProcedure,D057,Check clutch slave cylinder for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C029,Clutch Slave Cylinder,hasDiagnosticProcedure,D058,Inspect clutch fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C030,Differential,hasDiagnosticProcedure,D059,Inspect differential fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C030,Differential,hasDiagnosticProcedure,D060,Check for differential bearing wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C031,Live Axle,hasDiagnosticProcedure,D061,Inspect live axle for cracks or bending,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C031,Live Axle,hasDiagnosticProcedure,D062,Check axle bearings for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C032,Rigid Axle,hasDiagnosticProcedure,D063,Inspect rigid axle for cracks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C032,Rigid Axle,hasDiagnosticProcedure,D064,Check axle bearings for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C033,Slushbox,hasDiagnosticProcedure,D065,Check transmission fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C033,Slushbox,hasDiagnosticProcedure,D066,Inspect transmission for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C034,Universal Joint,hasDiagnosticProcedure,D067,Inspect universal joint for wear or play,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C034,Universal Joint,hasDiagnosticProcedure,D068,Check driveline alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C035,Viscous Coupling,hasDiagnosticProcedure,D069,Test viscous coupling operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C035,Viscous Coupling,hasDiagnosticProcedure,D070,Inspect viscous coupling fluid,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C036,Battery Replacement,hasDiagnosticProcedure,D071,Test battery voltage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C036,Battery Replacement,hasDiagnosticProcedure,D072,Inspect battery terminals for corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C037,Charging System,hasDiagnosticProcedure,D073,Test alternator output,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C037,Charging System,hasDiagnosticProcedure,D074,Check alternator belt tension,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C038,Check Engine Light Diagnosis,hasDiagnosticProcedure,D075,Scan for diagnostic trouble codes (DTCs),Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C038,Check Engine Light Diagnosis,hasDiagnosticProcedure,D076,Check sensors related to DTCs,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C039,Door Window Motor,hasDiagnosticProcedure,D077,Test power to window motor,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C039,Door Window Motor,hasDiagnosticProcedure,D078,Inspect window regulator for damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C040,Door Window Regulator,hasDiagnosticProcedure,D079,Inspect window regulator mechanism,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C040,Door Window Regulator,hasDiagnosticProcedure,D080,Check window alignment in tracks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C041,Headlamp Bulb,hasDiagnosticProcedure,D081,Inspect headlamp bulb for filament condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C041,Headlamp Bulb,hasDiagnosticProcedure,D082,Check headlamp socket for corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C042,Ignition Distributor Cap,hasDiagnosticProcedure,D083,Inspect distributor cap for cracks or carbon tracks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C042,Ignition Distributor Cap,hasDiagnosticProcedure,D084,Check distributor rotor for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C043,Ignition Wire Set,hasDiagnosticProcedure,D085,Test ignition wires for continuity,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C043,Ignition Wire Set,hasDiagnosticProcedure,D086,Inspect spark plug boots for damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C044,Power Door Lock Actuator,hasDiagnosticProcedure,D087,Test power to door lock actuator,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C044,Power Door Lock Actuator,hasDiagnosticProcedure,D088,Inspect actuator mechanism for obstruction,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C045,Starter Motor,hasDiagnosticProcedure,D089,Test starter motor solenoid,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C045,Starter Motor,hasDiagnosticProcedure,D090,Inspect starter motor brushes for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C046,Windshield Washer Pump,hasDiagnosticProcedure,D091,Test power to washer pump,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C046,Windshield Washer Pump,hasDiagnosticProcedure,D092,Inspect washer pump for clogs or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C047,Wiper Motor,hasDiagnosticProcedure,D093,Test power to wiper motor,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C047,Wiper Motor,hasDiagnosticProcedure,D094,Inspect wiper motor linkage for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C048,Canister Purge Valve,hasDiagnosticProcedure,D095,Test canister purge valve operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C048,Canister Purge Valve,hasDiagnosticProcedure,D096,Check for leaks in purge valve hoses,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C049,Catalytic Converter,hasDiagnosticProcedure,D097,Inspect catalytic converter for physical damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C049,Catalytic Converter,hasDiagnosticProcedure,D098,Check catalytic converter efficiency,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C050,Charcoal Canister,hasDiagnosticProcedure,D099,Test charcoal canister purge valve,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C050,Charcoal Canister,hasDiagnosticProcedure,D100,Inspect canister for cracks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C051,Exhaust Manifold,hasDiagnosticProcedure,D101,Inspect exhaust manifold for cracks or leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C051,Exhaust Manifold,hasDiagnosticProcedure,D102,Check exhaust manifold gasket for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C052,Exhaust Manifold Gasket,hasDiagnosticProcedure,D103,Inspect exhaust manifold gasket for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C052,Exhaust Manifold Gasket,hasDiagnosticProcedure,D104,Check exhaust manifold bolts for tightness,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C053,Fuel Tank Pressure Sensor,hasDiagnosticProcedure,D105,Test fuel tank pressure sensor,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C053,Fuel Tank Pressure Sensor,hasDiagnosticProcedure,D106,Check fuel tank cap for proper seal,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C054,Knock Sensor,hasDiagnosticProcedure,D107,Test knock sensor operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C054,Knock Sensor,hasDiagnosticProcedure,D108,Inspect for engine misfire codes,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C055,M.A.P. Sensor,hasDiagnosticProcedure,D109,Test M.A.P. sensor voltage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C055,M.A.P. Sensor,hasDiagnosticProcedure,D110,Inspect M.A.P. sensor vacuum hose,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C056,Oxygen Sensor,hasDiagnosticProcedure,D111,Test oxygen sensor voltage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C056,Oxygen Sensor,hasDiagnosticProcedure,D112,Inspect oxygen sensor wiring for damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C057,Balance Shaft,hasDiagnosticProcedure,D113,Inspect balance shaft for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C057,Balance Shaft,hasDiagnosticProcedure,D114,Check balance shaft alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C058,Boost Pressure,hasDiagnosticProcedure,D115,Check boost pressure with gauge,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C058,Boost Pressure,hasDiagnosticProcedure,D116,Inspect intercooler for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C059,Diesel Injection Pump,hasDiagnosticProcedure,D117,Test diesel injection pump pressure,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C059,Diesel Injection Pump,hasDiagnosticProcedure,D118,Inspect diesel injectors for leaks or clogs,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C060,Diesel Glow Plug,hasDiagnosticProcedure,D119,Test glow plug resistance,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C060,Diesel Glow Plug,hasDiagnosticProcedure,D120,Inspect glow plug for carbon buildup,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C061,Engine Mounts,hasDiagnosticProcedure,D121,Inspect engine mounts for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C061,Engine Mounts,hasDiagnosticProcedure,D122,Check mounting bolts for tightness,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C062,Exhaust Valve,hasDiagnosticProcedure,D123,Inspect exhaust valve for carbon buildup,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C062,Exhaust Valve,hasDiagnosticProcedure,D124,Check valve clearance,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C063,Fuel Injector,hasDiagnosticProcedure,D125,Test fuel injector spray pattern,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C063,Fuel Injector,hasDiagnosticProcedure,D126,Inspect injector for leaks or clogs,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C064,Idle Air Control Valve,hasDiagnosticProcedure,D127,Test IAC valve for proper operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C064,Idle Air Control Valve,hasDiagnosticProcedure,D128,Clean throttle body and IAC valve,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C065,Intake Valve,hasDiagnosticProcedure,D129,Inspect intake valve for carbon buildup,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C065,Intake Valve,hasDiagnosticProcedure,D130,Check valve clearance,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C066,Oil Pump,hasDiagnosticProcedure,D131,Test oil pressure with gauge,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C066,Oil Pump,hasDiagnosticProcedure,D132,Inspect oil pump for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C067,Piston Rings,hasDiagnosticProcedure,D133,Perform compression test,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C067,Piston Rings,hasDiagnosticProcedure,D134,Inspect piston rings for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C068,Timing Belt,hasDiagnosticProcedure,D135,Inspect timing belt for wear or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C068,Timing Belt,hasDiagnosticProcedure,D136,Check timing marks for alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C069,Valve Cover Gasket,hasDiagnosticProcedure,D137,Inspect valve cover gasket for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C069,Valve Cover Gasket,hasDiagnosticProcedure,D138,Check valve cover bolts for tightness,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C070,Fan Belt,hasDiagnosticProcedure,D139,Inspect fan belt for cuts or wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C070,Fan Belt,hasDiagnosticProcedure,D140,Check belt tension and alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C071,Horn,hasDiagnosticProcedure,D141,Check horn fuse,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C071,Horn,hasDiagnosticProcedure,D142,Test horn relay for operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C072,Battery Charging,hasDiagnosticProcedure,D143,Test battery voltage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C072,Battery Charging,hasDiagnosticProcedure,D144,Inspect alternator for proper operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C073,Engine Belt,hasDiagnosticProcedure,D145,Inspect engine belt for cuts or wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C073,Engine Belt,hasDiagnosticProcedure,D146,Check belt tension and alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C074,Steering Noise,hasDiagnosticProcedure,D147,Inspect power steering fluid level,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C074,Steering Noise,hasDiagnosticProcedure,D148,Check power steering pump and hoses for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C075,Shaft and Tires,hasDiagnosticProcedure,D149,Inspect shaft for balance and alignment,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C075,Shaft and Tires,hasDiagnosticProcedure,D150,Check tire pressure and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C076,Air Filter,hasDiagnosticProcedure,D151,Inspect air filter for clogs or dirt,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C076,Air Filter,hasDiagnosticProcedure,D152,Replace air filter if necessary,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C077,Engine Control Unit (ECU),hasDiagnosticProcedure,D153,Check ECU for fault codes,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C077,Engine Control Unit (ECU),hasDiagnosticProcedure,D154,Inspect ECU wiring harness for damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C078,Engine Oil,hasDiagnosticProcedure,D155,Check engine oil level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C078,Engine Oil,hasDiagnosticProcedure,D156,Inspect for oil leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C079,Fuel Filter,hasDiagnosticProcedure,D157,Inspect fuel filter for clogs or debris,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C079,Fuel Filter,hasDiagnosticProcedure,D158,Replace fuel filter if necessary,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C080,PCV Valve,hasDiagnosticProcedure,D159,Inspect PCV valve for clogs,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C080,PCV Valve,hasDiagnosticProcedure,D160,Check PCV valve hose for cracks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C081,Throttle Body,hasDiagnosticProcedure,D161,Inspect throttle body for carbon buildup,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C081,Throttle Body,hasDiagnosticProcedure,D162,Test throttle position sensor (TPS),Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C082,Fuel Injector,hasDiagnosticProcedure,D163,Test fuel injector spray pattern,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C082,Fuel Injector,hasDiagnosticProcedure,D164,Inspect injector for leaks or clogs,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C083,Fuel Pressure Regulator,hasDiagnosticProcedure,D165,Test fuel pressure regulator operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C083,Fuel Pressure Regulator,hasDiagnosticProcedure,D166,Check fuel pressure at regulator,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C084,Fuel Pump,hasDiagnosticProcedure,D167,Test fuel pump pressure,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C084,Fuel Pump,hasDiagnosticProcedure,D168,Inspect fuel pump for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C085,Fuel Tank,hasDiagnosticProcedure,D169,Inspect fuel tank for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C085,Fuel Tank,hasDiagnosticProcedure,D170,Check fuel filler cap for seal,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C086,Throttle Position Sensor,hasDiagnosticProcedure,D171,Test throttle position sensor (TPS) voltage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C086,Throttle Position Sensor,hasDiagnosticProcedure,D172,Inspect TPS wiring for damage or corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C087,Brake Fluid,hasDiagnosticProcedure,D173,Check brake fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C087,Brake Fluid,hasDiagnosticProcedure,D174,Inspect brake lines for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C088,Coolant Reservoir,hasDiagnosticProcedure,D175,Check coolant level in reservoir,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C088,Coolant Reservoir,hasDiagnosticProcedure,D176,Inspect reservoir for cracks or leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C089,Power Steering Fluid,hasDiagnosticProcedure,D177,Check power steering fluid level,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C089,Power Steering Fluid,hasDiagnosticProcedure,D178,Inspect power steering hoses for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C090,Radiator,hasDiagnosticProcedure,D179,Inspect radiator for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C090,Radiator,hasDiagnosticProcedure,D180,Check radiator cap for proper seal,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C091,Windshield Washer Fluid,hasDiagnosticProcedure,D181,Check washer fluid level,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C091,Windshield Washer Fluid,hasDiagnosticProcedure,D182,Inspect washer fluid pump for operation,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C092,Clutch Master Cylinder,hasDiagnosticProcedure,D183,Check clutch fluid level,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C092,Clutch Master Cylinder,hasDiagnosticProcedure,D184,Inspect master cylinder for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C093,Torque Converter,hasDiagnosticProcedure,D185,Inspect torque converter for leaks or damage,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C093,Torque Converter,hasDiagnosticProcedure,D186,Check transmission fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C094,Transmission Fluid,hasDiagnosticProcedure,D187,Check transmission fluid level and condition,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C094,Transmission Fluid,hasDiagnosticProcedure,D188,Inspect transmission pan and seals for leaks,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C095,Transmission Filter,hasDiagnosticProcedure,D189,Inspect transmission filter for clogs or debris,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C095,Transmission Filter,hasDiagnosticProcedure,D190,Replace transmission filter if necessary,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C096,Transmission Solenoid,hasDiagnosticProcedure,D191,Test transmission solenoids for electrical continuity,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C096,Transmission Solenoid,hasDiagnosticProcedure,D192,Inspect wiring harness for damage or corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C097,Wheel Bearing,hasDiagnosticProcedure,D193,Check wheel bearing for play,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C097,Wheel Bearing,hasDiagnosticProcedure,D194,Inspect bearing for signs of damage or corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C098,Tire Pressure Monitoring System (TPMS),hasDiagnosticProcedure,D195,Check tire pressures with gauge,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C098,Tire Pressure Monitoring System (TPMS),hasDiagnosticProcedure,D196,Inspect TPMS sensors for damage or corrosion,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C099,Wheel Hub,hasDiagnosticProcedure,D197,Inspect wheel hub for play or bearing noise,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+C099,Wheel Hub,hasDiagnosticProcedure,D198,Check wheel bearings for wear,Direct: Diagnostic_Procedures.Component_ID references Components.Component_ID
+D001,Check ABS fuse,producesResult,R001,Blown,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D001,Check ABS fuse,producesResult,R002,Intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D002,Inspect wiring to ABS module,producesResult,R003,Faulty wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D002,Inspect wiring to ABS module,producesResult,R004,Good wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D003,Inspect wheel speed sensor connections,producesResult,R005,Loose connections,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D003,Inspect wheel speed sensor connections,producesResult,R006,Secure connections,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D004,Check wheel speed sensor for debris or damage,producesResult,R007,Dirty/damaged,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D004,Check wheel speed sensor for debris or damage,producesResult,R008,Clean/intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D005,Check brake booster vacuum hose,producesResult,R009,Leaking,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D005,Check brake booster vacuum hose,producesResult,R010,Intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D006,Test brake booster vacuum pressure,producesResult,R011,Low vacuum pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D006,Test brake booster vacuum pressure,producesResult,R012,Normal vacuum pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D007,Inspect brake caliper for leaks,producesResult,R013,Leaking fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D007,Inspect brake caliper for leaks,producesResult,R014,No leaks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D008,Check brake caliper piston operation,producesResult,R015,Stuck piston,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D008,Check brake caliper piston operation,producesResult,R016,Free-moving piston,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D009,Inspect brake hose for cracks or leaks,producesResult,R017,Cracked/leaking hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D009,Inspect brake hose for cracks or leaks,producesResult,R018,Intact hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D010,Pressure test brake hose,producesResult,R019,Failed pressure test,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D010,Pressure test brake hose,producesResult,R020,Passes pressure test,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D011,Check brake fluid level in master cylinder,producesResult,R021,Low fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D011,Check brake fluid level in master cylinder,producesResult,R022,Normal fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D012,Inspect master cylinder for leaks or damage,producesResult,R023,Leaking/damaged,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D012,Inspect master cylinder for leaks or damage,producesResult,R024,Intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D013,Check brake pad thickness,producesResult,R025,Worn pads,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D013,Check brake pad thickness,producesResult,R026,Sufficient thickness pads,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D014,Inspect brake pad condition,producesResult,R027,Worn/damaged pads,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D014,Inspect brake pad condition,producesResult,R028,Good condition pads,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D015,Measure brake rotor thickness,producesResult,R029,Thin rotor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D015,Measure brake rotor thickness,producesResult,R030,Sufficient thickness rotor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D016,Inspect brake rotor for scoring or warping,producesResult,R031,Scored/warped rotor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D016,Inspect brake rotor for scoring or warping,producesResult,R032,Smooth rotor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D017,Inspect brake shoes for wear,producesResult,R033,Worn shoes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D017,Inspect brake shoes for wear,producesResult,R034,Good condition shoes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D018,Check brake drum for scoring or cracks,producesResult,R035,Scored/cracked drum,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D018,Check brake drum for scoring or cracks,producesResult,R036,Smooth drum,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D019,Check AC compressor clutch operation,producesResult,R037,Clutch not engaging,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D019,Check AC compressor clutch operation,producesResult,R038,Clutch engages properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D020,Inspect AC compressor for leaks or damage,producesResult,R039,Leaking/damaged compressor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D020,Inspect AC compressor for leaks or damage,producesResult,R040,Intact compressor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D021,Inspect AC condenser for debris or blockage,producesResult,R041,Debris/blockage present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D021,Inspect AC condenser for debris or blockage,producesResult,R042,Clean/clear condenser,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D022,Check for leaks in AC condenser,producesResult,R043,Leaking condenser,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D022,Check for leaks in AC condenser,producesResult,R044,No leaks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D023,Inspect AC evaporator for mold or mildew buildup,producesResult,R045,Mold/mildew present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D023,Inspect AC evaporator for mold or mildew buildup,producesResult,R046,Clean evaporator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D024,Check AC evaporator temperature sensor,producesResult,R047,Faulty sensor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D024,Check AC evaporator temperature sensor,producesResult,R048,Good sensor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D025,Check AC system pressure with gauge,producesResult,R049,Low pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D025,Check AC system pressure with gauge,producesResult,R050,Normal pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D026,Inspect for leaks in AC system,producesResult,R051,Leaking system,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D026,Inspect for leaks in AC system,producesResult,R052,No leaks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D027,Perform AC system diagnostic scan,producesResult,R053,Error codes present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D027,Perform AC system diagnostic scan,producesResult,R054,No error codes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D028,Check AC system components for proper operation,producesResult,R055,Component failure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D028,Check AC system components for proper operation,producesResult,R056,Components working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D029,Inspect and replace cabin air filter,producesResult,R057,Dirty/clogged filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D029,Inspect and replace cabin air filter,producesResult,R058,Clean/new filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D030,Check for debris in cabin air intake,producesResult,R059,Debris in intake,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D030,Check for debris in cabin air intake,producesResult,R060,Clear intake,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D031,Test blower motor operation,producesResult,R061,Motor not running,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D031,Test blower motor operation,producesResult,R062,Motor running properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D032,Inspect blower motor for debris or damage,producesResult,R063,Debris/damage present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D032,Inspect blower motor for debris or damage,producesResult,R064,Clean/intact motor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D033,Test blower motor resistor continuity,producesResult,R065,Resistor failure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D033,Test blower motor resistor continuity,producesResult,R066,Resistor working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D034,Inspect resistor for overheating or burn marks,producesResult,R067,Overheated/burned resistor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D034,Inspect resistor for overheating or burn marks,producesResult,R068,Good condition resistor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D035,Check coolant level and condition,producesResult,R069,Low/dirty coolant,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D035,Check coolant level and condition,producesResult,R070,Sufficient/clean coolant,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D036,Inspect radiator and hoses for leaks,producesResult,R071,Leaking radiator/hoses,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D036,Inspect radiator and hoses for leaks,producesResult,R072,No leaks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D037,Pressure test cooling system,producesResult,R073,Leaking system,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D037,Pressure test cooling system,producesResult,R074,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D038,"Inspect radiator, hoses, and water pump for leaks",producesResult,R075,Leaking component found,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D038,"Inspect radiator, hoses, and water pump for leaks",producesResult,R076,Components are intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D039,Check radiator for blockage or damage,producesResult,R077,Blocked/damaged radiator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D039,Check radiator for blockage or damage,producesResult,R078,Clear/intact radiator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D040,Test thermostat operation,producesResult,R079,Faulty thermostat,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D040,Test thermostat operation,producesResult,R080,Thermostat functioning properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D041,Inspect heater core for leaks,producesResult,R081,Leaking heater core,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D041,Inspect heater core for leaks,producesResult,R082,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D042,Check coolant flow through heater core,producesResult,R083,Restricted flow,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D042,Check coolant flow through heater core,producesResult,R084,Good coolant flow,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D043,Inspect heater hose connections,producesResult,R085,Loose/damaged connections,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D043,Inspect heater hose connections,producesResult,R086,Secure/intact connections,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D044,Pressure test heater hoses,producesResult,R087,Leaking hose detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D044,Pressure test heater hoses,producesResult,R088,No leaks found,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D045,Test radiator fan operation,producesResult,R089,Fan not spinning,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D045,Test radiator fan operation,producesResult,R090,Fan operates correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D046,Inspect radiator fan motor and relay,producesResult,R091,Faulty motor/relay,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D046,Inspect radiator fan motor and relay,producesResult,R092,Motor/relay functioning properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D047,Inspect radiator hoses for damage,producesResult,R093,Damaged hoses found,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D047,Inspect radiator hoses for damage,producesResult,R094,Hoses are in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D048,Check hose connections for leaks,producesResult,R095,Leaking connections,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D048,Check hose connections for leaks,producesResult,R096,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D049,Inspect water pump for leaks,producesResult,R097,Leaking pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D049,Inspect water pump for leaks,producesResult,R098,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D050,Test water pump for proper operation,producesResult,R099,Faulty pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D050,Test water pump for proper operation,producesResult,R100,Pump working correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D051,Inspect bevel gears for wear or damage,producesResult,R101,Worn/damaged gears,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D051,Inspect bevel gears for wear or damage,producesResult,R102,Gears in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D052,Check gear oil level and condition,producesResult,R103,Low/dirty gear oil,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D052,Check gear oil level and condition,producesResult,R104,Sufficient/clean gear oil,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D053,Inspect center differential fluid,producesResult,R105,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D053,Inspect center differential fluid,producesResult,R106,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D054,Check for excessive play in center differential,producesResult,R107,Excessive play detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D054,Check for excessive play in center differential,producesResult,R108,No excessive play,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D055,Inspect clutch cable for fraying or stretching,producesResult,R109,Damaged cable,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D055,Inspect clutch cable for fraying or stretching,producesResult,R110,Intact cable,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D056,Adjust clutch cable tension,producesResult,R111,Incorrect tension,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D056,Adjust clutch cable tension,producesResult,R112,Correct tension,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D057,Check clutch slave cylinder for leaks,producesResult,R113,Leaking cylinder,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D057,Check clutch slave cylinder for leaks,producesResult,R114,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D058,Inspect clutch fluid level and condition,producesResult,R115,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D058,Inspect clutch fluid level and condition,producesResult,R116,Sufficient/clean fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D059,Inspect differential fluid level and condition,producesResult,R117,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D059,Inspect differential fluid level and condition,producesResult,R118,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D060,Check for differential bearing wear,producesResult,R119,Worn bearings,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D060,Check for differential bearing wear,producesResult,R120,Bearings in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D061,Inspect live axle for cracks or bending,producesResult,R121,Cracked/bent axle,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D061,Inspect live axle for cracks or bending,producesResult,R122,Axle is intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D062,Check axle bearings for wear,producesResult,R123,Worn bearings,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D062,Check axle bearings for wear,producesResult,R124,Bearings in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D063,Inspect rigid axle for cracks or damage,producesResult,R125,Cracked/damaged axle,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D063,Inspect rigid axle for cracks or damage,producesResult,R126,Axle in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D064,Check axle bearings for wear,producesResult,R127,Worn bearings,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D064,Check axle bearings for wear,producesResult,R128,Bearings in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D065,Check transmission fluid level and condition,producesResult,R129,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D065,Check transmission fluid level and condition,producesResult,R130,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D066,Inspect transmission for leaks,producesResult,R131,Leaking transmission,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D066,Inspect transmission for leaks,producesResult,R132,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D067,Inspect universal joint for wear or play,producesResult,R133,Worn/play detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D067,Inspect universal joint for wear or play,producesResult,R134,Joint in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D068,Check driveline alignment,producesResult,R135,Misaligned driveline,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D068,Check driveline alignment,producesResult,R136,Properly aligned driveline,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D069,Test viscous coupling operation,producesResult,R137,Coupling failure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D069,Test viscous coupling operation,producesResult,R138,Coupling functioning properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D070,Inspect viscous coupling fluid,producesResult,R139,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D070,Inspect viscous coupling fluid,producesResult,R140,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D071,Test battery voltage,producesResult,R141,Low voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D071,Test battery voltage,producesResult,R142,Sufficient voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D072,Inspect battery terminals for corrosion,producesResult,R143,Corroded terminals,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D072,Inspect battery terminals for corrosion,producesResult,R144,Clean terminals,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D073,Test alternator output,producesResult,R145,Low output,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D073,Test alternator output,producesResult,R146,Normal output,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D074,Check alternator belt tension,producesResult,R147,Loose belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D074,Check alternator belt tension,producesResult,R148,Properly tensioned belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D075,Scan for diagnostic trouble codes (DTCs),producesResult,R149,DTCs present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D075,Scan for diagnostic trouble codes (DTCs),producesResult,R150,No DTCs,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D076,Check sensors related to DTCs,producesResult,R151,Faulty sensor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D076,Check sensors related to DTCs,producesResult,R152,Sensor working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D077,Test power to window motor,producesResult,R153,No power,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D077,Test power to window motor,producesResult,R154,Power present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D078,Inspect window regulator for damage,producesResult,R155,Damaged regulator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D078,Inspect window regulator for damage,producesResult,R156,Regulator intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D079,Inspect window regulator mechanism,producesResult,R157,Mechanism jammed,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D079,Inspect window regulator mechanism,producesResult,R158,Mechanism functioning,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D080,Check window alignment in tracks,producesResult,R159,Misaligned window,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D080,Check window alignment in tracks,producesResult,R160,Properly aligned window,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D081,Inspect headlamp bulb for filament condition,producesResult,R161,Burnt out filament,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D081,Inspect headlamp bulb for filament condition,producesResult,R162,Filament intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D082,Check headlamp socket for corrosion,producesResult,R163,Corroded socket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D082,Check headlamp socket for corrosion,producesResult,R164,Clean socket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D083,Inspect distributor cap for cracks or carbon tracks,producesResult,R165,Cracked/damaged cap,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D083,Inspect distributor cap for cracks or carbon tracks,producesResult,R166,Cap in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D084,Check distributor rotor for wear,producesResult,R167,Worn rotor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D084,Check distributor rotor for wear,producesResult,R168,Rotor in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D085,Test ignition wires for continuity,producesResult,R169,Broken wire,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D085,Test ignition wires for continuity,producesResult,R170,Wires intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D086,Inspect spark plug boots for damage,producesResult,R171,Damaged boots,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D086,Inspect spark plug boots for damage,producesResult,R172,Intact boots,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D087,Test power to door lock actuator,producesResult,R173,No power,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D087,Test power to door lock actuator,producesResult,R174,Power present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D088,Inspect actuator mechanism for obstruction,producesResult,R175,Obstructed mechanism,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D088,Inspect actuator mechanism for obstruction,producesResult,R176,Clear mechanism,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D089,Test starter motor solenoid,producesResult,R177,Faulty solenoid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D089,Test starter motor solenoid,producesResult,R178,Solenoid working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D090,Inspect starter motor brushes for wear,producesResult,R179,Worn brushes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D090,Inspect starter motor brushes for wear,producesResult,R180,Brushes in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D091,Test power to washer pump,producesResult,R181,No power,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D091,Test power to washer pump,producesResult,R182,Power present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D092,Inspect washer pump for clogs or damage,producesResult,R183,Clogged/damaged pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D092,Inspect washer pump for clogs or damage,producesResult,R184,Clean/intact pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D093,Test power to wiper motor,producesResult,R185,No power,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D093,Test power to wiper motor,producesResult,R186,Power present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D094,Inspect wiper motor linkage for wear,producesResult,R187,Worn linkage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D094,Inspect wiper motor linkage for wear,producesResult,R188,Intact linkage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D095,Test canister purge valve operation,producesResult,R189,Valve stuck open/closed,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D095,Test canister purge valve operation,producesResult,R190,Valve operates correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D096,Check for leaks in purge valve hoses,producesResult,R191,Leaking hoses,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D096,Check for leaks in purge valve hoses,producesResult,R192,No leaks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D097,Inspect catalytic converter for physical damage,producesResult,R193,Damaged converter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D097,Inspect catalytic converter for physical damage,producesResult,R194,Converter intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D098,Check catalytic converter efficiency,producesResult,R195,Low efficiency,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D098,Check catalytic converter efficiency,producesResult,R196,High efficiency,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D099,Test charcoal canister purge valve,producesResult,R197,Valve stuck open/closed,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D099,Test charcoal canister purge valve,producesResult,R198,Valve operates correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D100,Inspect canister for cracks or damage,producesResult,R199,Cracked/damaged canister,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D100,Inspect canister for cracks or damage,producesResult,R200,Intact canister,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D101,Inspect exhaust manifold for cracks or leaks,producesResult,R201,Cracked/leaking manifold,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D101,Inspect exhaust manifold for cracks or leaks,producesResult,R202,Intact manifold,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D102,Check exhaust manifold gasket for leaks,producesResult,R203,Leaking gasket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D102,Check exhaust manifold gasket for leaks,producesResult,R204,Good gasket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D103,Inspect exhaust manifold gasket for leaks,producesResult,R205,Leaking gasket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D103,Inspect exhaust manifold gasket for leaks,producesResult,R206,Good gasket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D104,Check exhaust manifold bolts for tightness,producesResult,R207,Loose bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D104,Check exhaust manifold bolts for tightness,producesResult,R208,Tight bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D105,Test fuel tank pressure sensor,producesResult,R209,Faulty sensor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D105,Test fuel tank pressure sensor,producesResult,R210,Sensor working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D106,Check fuel tank cap for proper seal,producesResult,R211,Loose cap,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D106,Check fuel tank cap for proper seal,producesResult,R212,Sealed cap,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D107,Test knock sensor operation,producesResult,R213,Faulty sensor,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D107,Test knock sensor operation,producesResult,R214,Sensor working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D108,Inspect for engine misfire codes,producesResult,R215,Misfire codes present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D108,Inspect for engine misfire codes,producesResult,R216,No misfire codes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D109,Test M.A.P. sensor voltage,producesResult,R217,Low voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D109,Test M.A.P. sensor voltage,producesResult,R218,Normal voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D110,Inspect M.A.P. sensor vacuum hose,producesResult,R219,Leaking hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D110,Inspect M.A.P. sensor vacuum hose,producesResult,R220,Intact hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D111,Test oxygen sensor voltage,producesResult,R221,Low voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D111,Test oxygen sensor voltage,producesResult,R222,Normal voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D112,Inspect oxygen sensor wiring for damage,producesResult,R223,Damaged wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D112,Inspect oxygen sensor wiring for damage,producesResult,R224,Intact wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D113,Inspect balance shaft for wear or damage,producesResult,R225,Worn/damaged shaft,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D113,Inspect balance shaft for wear or damage,producesResult,R226,Shaft in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D114,Check balance shaft alignment,producesResult,R227,Misaligned shaft,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D114,Check balance shaft alignment,producesResult,R228,Properly aligned shaft,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D115,Check boost pressure with gauge,producesResult,R229,Low boost pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D115,Check boost pressure with gauge,producesResult,R230,Normal boost pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D116,Inspect intercooler for leaks or damage,producesResult,R231,Leaking/damaged intercooler,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D116,Inspect intercooler for leaks or damage,producesResult,R232,Intact intercooler,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D117,Test diesel injection pump pressure,producesResult,R233,Low pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D117,Test diesel injection pump pressure,producesResult,R234,Normal pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D118,Inspect diesel injectors for leaks or clogs,producesResult,R235,Leaking/clogged injectors,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D118,Inspect diesel injectors for leaks or clogs,producesResult,R236,Clean/in-tolerance injectors,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D119,Test glow plug resistance,producesResult,R237,High resistance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D119,Test glow plug resistance,producesResult,R238,Normal resistance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D120,Inspect glow plug for carbon buildup,producesResult,R239,Carbon buildup,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D120,Inspect glow plug for carbon buildup,producesResult,R240,Clean plug,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D121,Inspect engine mounts for wear or damage,producesResult,R241,Worn/damaged mounts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D121,Inspect engine mounts for wear or damage,producesResult,R242,Mounts in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D122,Check mounting bolts for tightness,producesResult,R243,Loose bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D122,Check mounting bolts for tightness,producesResult,R244,Tight bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D123,Inspect exhaust valve for carbon buildup,producesResult,R245,Buildup on valve,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D123,Inspect exhaust valve for carbon buildup,producesResult,R246,Clean valve,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D124,Check valve clearance,producesResult,R247,Incorrect clearance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D124,Check valve clearance,producesResult,R248,Correct clearance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D125,Test fuel injector spray pattern,producesResult,R249,Irregular spray pattern,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D125,Test fuel injector spray pattern,producesResult,R250,Uniform spray pattern,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D126,Inspect injector for leaks or clogs,producesResult,R251,Leaking/clogged injector,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D126,Inspect injector for leaks or clogs,producesResult,R252,Clean/in-tolerance injector,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D127,Test IAC valve for proper operation,producesResult,R253,Valve stuck open/closed,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D127,Test IAC valve for proper operation,producesResult,R254,Valve operates correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D128,Clean throttle body and IAC valve,producesResult,R255,Dirty components,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D128,Clean throttle body and IAC valve,producesResult,R256,Clean components,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D129,Inspect intake valve for carbon buildup,producesResult,R257,Buildup on valve,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D129,Inspect intake valve for carbon buildup,producesResult,R258,Clean valve,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D130,Check valve clearance,producesResult,R259,Incorrect clearance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D130,Check valve clearance,producesResult,R260,Correct clearance,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D131,Test oil pressure with gauge,producesResult,R261,Low oil pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D131,Test oil pressure with gauge,producesResult,R262,Normal oil pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D132,Inspect oil pump for wear or damage,producesResult,R263,Worn/damaged pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D132,Inspect oil pump for wear or damage,producesResult,R264,Pump in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D133,Perform compression test,producesResult,R265,Low compression,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D133,Perform compression test,producesResult,R266,Good compression,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D134,Inspect piston rings for wear or damage,producesResult,R267,Worn/damaged rings,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D134,Inspect piston rings for wear or damage,producesResult,R268,Rings in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D135,Inspect timing belt for wear or damage,producesResult,R269,Worn/damaged belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D135,Inspect timing belt for wear or damage,producesResult,R270,Belt in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D136,Check timing marks for alignment,producesResult,R271,Misaligned timing marks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D136,Check timing marks for alignment,producesResult,R272,Properly aligned marks,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D137,Inspect valve cover gasket for leaks,producesResult,R273,Leaking gasket,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D137,Inspect valve cover gasket for leaks,producesResult,R274,Good gasket seal,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D138,Check valve cover bolts for tightness,producesResult,R275,Loose bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D138,Check valve cover bolts for tightness,producesResult,R276,Tight bolts,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D139,Inspect fan belt for cuts or wear,producesResult,R277,Cut/worn belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D139,Inspect fan belt for cuts or wear,producesResult,R278,Belt in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D140,Check belt tension and alignment,producesResult,R279,Loose/misaligned belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D140,Check belt tension and alignment,producesResult,R280,Properly tensioned/aligned belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D141,Check horn fuse,producesResult,R281,Blown fuse,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D141,Check horn fuse,producesResult,R282,Fuse intact,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D142,Test horn relay for operation,producesResult,R283,Faulty relay,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D142,Test horn relay for operation,producesResult,R284,Relay working properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D143,Test battery voltage,producesResult,R285,Low voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D143,Test battery voltage,producesResult,R286,Normal voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D144,Inspect alternator for proper operation,producesResult,R287,Faulty alternator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D144,Inspect alternator for proper operation,producesResult,R288,Alternator working correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D145,Inspect engine belt for cuts or wear,producesResult,R289,Cut/worn belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D145,Inspect engine belt for cuts or wear,producesResult,R290,Belt in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D146,Check belt tension and alignment,producesResult,R291,Loose/misaligned belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D146,Check belt tension and alignment,producesResult,R292,Properly tensioned/aligned belt,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D147,Inspect power steering fluid level,producesResult,R293,Low fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D147,Inspect power steering fluid level,producesResult,R294,Sufficient fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D148,Check power steering pump and hoses for leaks,producesResult,R295,Leaking pump/hoses,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D148,Check power steering pump and hoses for leaks,producesResult,R296,Pump and hoses in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D149,Inspect shaft for balance and alignment,producesResult,R297,Imbalanced/misaligned shaft,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D149,Inspect shaft for balance and alignment,producesResult,R298,Properly balanced/aligned shaft,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D150,Check tire pressure and condition,producesResult,R299,Low/inappropriate pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D150,Check tire pressure and condition,producesResult,R300,Correct tire pressure and condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D151,Inspect air filter for clogs or dirt,producesResult,R301,Clogged/dirty filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D151,Inspect air filter for clogs or dirt,producesResult,R302,Clean filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D152,Replace air filter if necessary,producesResult,R303,Replace filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D152,Replace air filter if necessary,producesResult,R304,Filter in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D153,Check ECU for fault codes,producesResult,R305,Fault codes present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D153,Check ECU for fault codes,producesResult,R306,No fault codes,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D154,Inspect ECU wiring harness for damage,producesResult,R307,Damaged harness,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D154,Inspect ECU wiring harness for damage,producesResult,R308,Intact harness,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D155,Check engine oil level and condition,producesResult,R309,Low/dirty oil,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D155,Check engine oil level and condition,producesResult,R310,Clean/sufficient oil,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D156,Inspect for oil leaks,producesResult,R311,Oil leaks present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D156,Inspect for oil leaks,producesResult,R312,No leaks detected,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D157,Inspect fuel filter for clogs or debris,producesResult,R313,Clogged/dirty filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D157,Inspect fuel filter for clogs or debris,producesResult,R314,Clean filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D158,Replace fuel filter if necessary,producesResult,R315,Replace filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D158,Replace fuel filter if necessary,producesResult,R316,Filter in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D159,Inspect PCV valve for clogs,producesResult,R317,Clogged valve,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D159,Inspect PCV valve for clogs,producesResult,R318,Valve clear,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D160,Check PCV valve hose for cracks,producesResult,R319,Cracked hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D160,Check PCV valve hose for cracks,producesResult,R320,Intact hose,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D161,Inspect throttle body for carbon buildup,producesResult,R321,Buildup present,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D161,Inspect throttle body for carbon buildup,producesResult,R322,Clean throttle body,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D162,Test throttle position sensor (TPS),producesResult,R323,Faulty TPS,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D162,Test throttle position sensor (TPS),producesResult,R324,TPS working correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D163,Test fuel injector spray pattern,producesResult,R325,Irregular spray pattern,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D163,Test fuel injector spray pattern,producesResult,R326,Uniform spray pattern,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D164,Inspect injector for leaks or clogs,producesResult,R327,Leaking/clogged injector,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D164,Inspect injector for leaks or clogs,producesResult,R328,Clean/in-tolerance injector,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D165,Test fuel pressure regulator operation,producesResult,R329,Regulator malfunction,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D165,Test fuel pressure regulator operation,producesResult,R330,Regulator functions correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D166,Check fuel pressure at regulator,producesResult,R331,Low/high pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D166,Check fuel pressure at regulator,producesResult,R332,Correct pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D167,Test fuel pump pressure,producesResult,R333,Low pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D167,Test fuel pump pressure,producesResult,R334,Normal pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D168,Inspect fuel pump for leaks or damage,producesResult,R335,Leaking/damaged pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D168,Inspect fuel pump for leaks or damage,producesResult,R336,Intact pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D169,Inspect fuel tank for leaks or damage,producesResult,R337,Leaking/damaged tank,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D169,Inspect fuel tank for leaks or damage,producesResult,R338,Tank in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D170,Check fuel filler cap for seal,producesResult,R339,Loose/broken cap,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D170,Check fuel filler cap for seal,producesResult,R340,Cap seals properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D171,Test throttle position sensor (TPS) voltage,producesResult,R341,Low voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D171,Test throttle position sensor (TPS) voltage,producesResult,R342,Normal voltage,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D172,Inspect TPS wiring for damage or corrosion,producesResult,R343,Damaged/corroded wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D172,Inspect TPS wiring for damage or corrosion,producesResult,R344,Intact wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D173,Check brake fluid level and condition,producesResult,R345,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D173,Check brake fluid level and condition,producesResult,R346,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D174,Inspect brake lines for leaks,producesResult,R347,Leaking lines,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D174,Inspect brake lines for leaks,producesResult,R348,Lines in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D175,Check coolant level in reservoir,producesResult,R349,Low coolant level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D175,Check coolant level in reservoir,producesResult,R350,Sufficient coolant level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D176,Inspect reservoir for cracks or leaks,producesResult,R351,Cracked/leaking reservoir,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D176,Inspect reservoir for cracks or leaks,producesResult,R352,Intact reservoir,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D177,Check power steering fluid level,producesResult,R353,Low fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D177,Check power steering fluid level,producesResult,R354,Sufficient fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D178,Inspect power steering hoses for leaks,producesResult,R355,Leaking hoses,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D178,Inspect power steering hoses for leaks,producesResult,R356,Hoses in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D179,Inspect radiator for leaks or damage,producesResult,R357,Leaking/damaged radiator,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D179,Inspect radiator for leaks or damage,producesResult,R358,Radiator in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D180,Check radiator cap for proper seal,producesResult,R359,Loose/broken cap,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D180,Check radiator cap for proper seal,producesResult,R360,Cap seals properly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D181,Check washer fluid level,producesResult,R361,Low fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D181,Check washer fluid level,producesResult,R362,Sufficient fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D182,Inspect washer fluid pump for operation,producesResult,R363,Faulty pump,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D182,Inspect washer fluid pump for operation,producesResult,R364,Pump operates correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D183,Check clutch fluid level,producesResult,R365,Low fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D183,Check clutch fluid level,producesResult,R366,Sufficient fluid level,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D184,Inspect master cylinder for leaks,producesResult,R367,Leaking cylinder,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D184,Inspect master cylinder for leaks,producesResult,R368,Cylinder in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D185,Inspect torque converter for leaks or damage,producesResult,R369,Leaking/damaged converter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D185,Inspect torque converter for leaks or damage,producesResult,R370,Converter in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D186,Check transmission fluid level and condition,producesResult,R371,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D186,Check transmission fluid level and condition,producesResult,R372,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D187,Check transmission fluid level and condition,producesResult,R373,Low/dirty fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D187,Check transmission fluid level and condition,producesResult,R374,Clean/sufficient fluid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D188,Inspect transmission pan and seals for leaks,producesResult,R375,Leaking pan/seals,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D188,Inspect transmission pan and seals for leaks,producesResult,R376,Pan/seals in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D189,Inspect transmission filter for clogs or debris,producesResult,R377,Clogged/dirty filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D189,Inspect transmission filter for clogs or debris,producesResult,R378,Clean filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D190,Replace transmission filter if necessary,producesResult,R379,Replace filter,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D190,Replace transmission filter if necessary,producesResult,R380,Filter in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D191,Test transmission solenoids for electrical continuity,producesResult,R381,Faulty solenoid,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D191,Test transmission solenoids for electrical continuity,producesResult,R382,Solenoid working correctly,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D192,Inspect wiring harness for damage or corrosion,producesResult,R383,Damaged/corroded wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D192,Inspect wiring harness for damage or corrosion,producesResult,R384,Intact wiring,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D193,Check wheel bearing for play,producesResult,R385,Loose/worn bearing,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D193,Check wheel bearing for play,producesResult,R386,Bearing in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D194,Inspect bearing for signs of damage or corrosion,producesResult,R387,Damaged/corroded bearing,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D194,Inspect bearing for signs of damage or corrosion,producesResult,R388,Clean/intact bearing,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D195,Check tire pressures with gauge,producesResult,R389,Low/high pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D195,Check tire pressures with gauge,producesResult,R390,Correct pressure,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D196,Inspect TPMS sensors for damage or corrosion,producesResult,R391,Damaged/corroded sensors,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D196,Inspect TPMS sensors for damage or corrosion,producesResult,R392,Clean/intact sensors,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D197,Inspect wheel hub for play or bearing noise,producesResult,R393,Loose/worn hub,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D197,Inspect wheel hub for play or bearing noise,producesResult,R394,Hub in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D198,Check wheel bearings for wear,producesResult,R395,Worn bearings,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID
+D198,Check wheel bearings for wear,producesResult,R396,Bearings in good condition,Direct: Diagnostic_Results.Procedure_ID references Diagnostic_Procedures.Procedure_ID

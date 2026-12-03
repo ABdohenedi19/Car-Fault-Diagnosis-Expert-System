@@ -1,0 +1,197 @@
+﻿Symptom_ID,Symptom_Name,Component_ID
+SY001,ABS warning light on,C001
+SY002,Brake pedal pulsation,C001
+SY003,ABS light stays on,C002
+SY004,Erratic speedometer,C002
+SY005,Spongy brake pedal,C003
+SY006,Hard brake pedal,C003
+SY007,Brake pulling to one side,C004
+SY008,Brake dragging,C004
+SY009,Brake fluid leak,C005
+SY010,Soft brake pedal,C005
+SY011,Spongy brake pedal,C006
+SY012,Brake fluid leaks,C006
+SY013,Squealing brakes,C007
+SY014,Brake pedal pulsation,C007
+SY015,Brake pedal pulsation,C008
+SY016,Steering wheel vibration,C008
+SY017,Spongy brake pedal,C009
+SY018,Brake dragging,C009
+SY019,No cold air from vents,C010
+SY020,Loud noise when AC is on,C010
+SY021,Warm air from AC vents,C011
+SY022,AC system not cooling,C011
+SY023,Musty odor from vents,C012
+SY024,Weak airflow from vents,C012
+SY025,Warm air from vents,C013
+SY026,Low AC system pressure,C013
+SY027,AC system not working,C014
+SY028,Unusual noise from AC system,C014
+SY029,Musty odor from vents,C015
+SY030,Reduced airflow from vents,C015
+SY031,No air from vents,C016
+SY032,Loud noise from HVAC system,C016
+SY033,HVAC fan speed erratic,C017
+SY034,HVAC fan only works on certain settings,C017
+SY035,Engine overheating,C018
+SY036,Coolant leaks under the vehicle,C018
+SY037,Visible coolant puddle under vehicle,C019
+SY038,Coolant odor in cabin,C019
+SY039,Engine overheating,C020
+SY040,Temperature gauge in red zone,C020
+SY041,No heat from vents,C021
+SY042,Sweet smell in cabin,C021
+SY043,Coolant odor in cabin,C022
+SY044,Visible coolant leak under vehicle,C022
+SY045,Engine overheating,C023
+SY046,AC not cooling at idle,C023
+SY047,Coolant leak under vehicle,C024
+SY048,Visible wear/cracks on hoses,C024
+SY049,Engine overheating,C025
+SY050,Coolant leak near front of engine,C025
+SY051,Whining noise from drivetrain,C026
+SY052,Difficulty shifting gears,C026
+SY053,Vehicle binding on turns,C027
+SY054,Noise from drivetrain while turning,C027
+SY055,Clutch pedal feels loose,C028
+SY056,Difficulty engaging gears,C028
+SY057,Clutch pedal feels spongy,C029
+SY058,Fluid leak near clutch pedal,C029
+SY059,Whining noise from rear end,C030
+SY060,Vehicle vibration at high speeds,C030
+SY061,Axle noise while turning,C031
+SY062,Vehicle leans to one side,C031
+SY063,Vehicle bounces over bumps,C032
+SY064,Loud noise from rear axle,C032
+SY065,Transmission slipping,C033
+SY066,Delay in gear engagement,C033
+SY067,Driveline vibration,C034
+SY068,Clunking noise when shifting,C034
+SY069,Vehicle binding during turns,C035
+SY070,Noise from drivetrain while turning,C035
+SY071,Engine cranks slowly,C036
+SY072,Clicking sound when starting,C036
+SY073,Battery warning light on,C037
+SY074,Dim headlights,C037
+SY075,Check engine light on,C038
+SY076,Poor engine performance,C038
+SY077,Window does not move,C039
+SY078,Window moves intermittently,C039
+SY079,Window off track,C040
+SY080,Window stuck in one position,C040
+SY081,Headlight not working,C041
+SY082,Dim headlight,C041
+SY083,Engine misfires,C042
+SY084,Difficulty starting engine,C042
+SY085,Engine misfires,C043
+SY086,Poor fuel economy,C043
+SY087,Door lock not responding,C044
+SY088,Clicking sound from door,C044
+SY089,Engine does not crank,C045
+SY090,Clicking sound when key is turned,C045
+SY091,No washer fluid spray,C046
+SY092,Weak washer fluid spray,C046
+SY093,Wipers not working,C047
+SY094,Wipers operate intermittently,C047
+SY095,Check engine light on,C048
+SY096,Rough idle,C048
+SY097,Rotten egg smell from exhaust,C049
+SY098,Check engine light on,C049
+SY099,Fuel odor from vehicle,C050
+SY100,Check engine light on,C050
+SY101,Loud exhaust noise,C051
+SY102,Exhaust smell in cabin,C051
+SY103,Loud exhaust noise,C052
+SY104,Visible exhaust leaks,C052
+SY105,Check engine light on,C053
+SY106,Gas cap warning light,C053
+SY107,Engine knocking/pinging,C054
+SY108,Poor fuel economy,C054
+SY109,Check engine light on,C055
+SY110,Rough idle,C055
+SY111,Check engine light on,C056
+SY112,Poor fuel economy,C056
+SY113,Engine vibration,C057
+SY114,Rough idle,C057
+SY115,Loss of power,C058
+SY116,Turbo lag,C058
+SY117,Engine misfires,C059
+SY118,Black smoke from exhaust,C059
+SY119,Hard starting in cold weather,C060
+SY120,Glow plug indicator light stays on,C060
+SY121,Excessive engine movement,C061
+SY122,Clunking noise when accelerating,C061
+SY123,Engine misfires,C062
+SY124,Rough idle,C062
+SY125,Engine misfires,C063
+SY126,Poor fuel economy,C063
+SY127,Erratic idle speed,C064
+SY128,Stalling at idle,C064
+SY129,Engine misfires,C065
+SY130,Rough idle,C065
+SY131,Low oil pressure warning light,C066
+SY132,Engine knocking noise,C066
+SY133,Blue smoke from exhaust,C067
+SY134,Loss of engine power,C067
+SY135,Engine misfires,C068
+SY136,Engine won't start,C068
+SY137,Oil leak around valve cover,C069
+SY138,Burning oil smell from engine bay,C069
+SY139,Engine overheating,C070
+SY140,Squealing noise from engine bay,C070
+SY141,No sound when horn button pressed,C071
+SY142,Battery warning light on,C072
+SY143,Low voltage,C072
+SY144,Engine performance issues,C073
+SY145,Squealing noise from engine bay,C073
+SY146,Noise when turning steering wheel,C074
+SY147,Uneven tire wear,C075
+SY148,Vibration while driving,C075
+SY149,Decreased engine performance,C076
+SY150,Black smoke from exhaust,C076
+SY151,Engine misfires,C077
+SY152,Poor fuel economy,C077
+SY153,Low oil pressure warning light,C078
+SY154,Loud engine noise,C078
+SY155,Engine stalls at high speeds,C079
+SY156,Poor acceleration,C079
+SY157,Oil leaks,C080
+SY158,Rough idle,C080
+SY159,Poor acceleration,C081
+SY160,Stalling at idle,C081
+SY161,Engine misfires,C082
+SY162,Poor fuel economy,C082
+SY163,Engine stalls,C083
+SY164,Black smoke from exhaust,C083
+SY165,Engine sputters at high speeds,C084
+SY166,Loss of power,C084
+SY167,Fuel odor inside vehicle,C085
+SY168,Visible fuel leak under vehicle,C085
+SY169,Engine hesitates on acceleration,C086
+SY170,Stalling at idle,C086
+SY171,Soft brake pedal,C087
+SY172,Brake warning light on,C087
+SY173,Engine overheating,C088
+SY174,Low coolant warning light,C088
+SY175,Whining noise when turning,C089
+SY176,Stiff steering wheel,C089
+SY177,Engine overheating,C090
+SY178,Coolant leak,C090
+SY179,No washer fluid spray,C091
+SY180,Weak washer fluid spray,C091
+SY181,Soft clutch pedal,C092
+SY182,Clutch slipping,C092
+SY183,Slipping gears,C093
+SY184,Shuddering during acceleration,C093
+SY185,Gears slipping,C094
+SY186,Transmission overheating,C094
+SY187,Delayed shifting,C095
+SY188,Transmission slipping,C095
+SY189,Erratic shifting,C096
+SY190,Transmission won't shift gears,C096
+SY191,Grinding noise from wheels,C097
+SY192,Uneven tire wear,C097
+SY193,TPMS warning light on,C098
+SY194,Low tire pressure,C098
+SY195,Clicking or popping noise when turning,C099
+SY196,Wheel wobbling,C099
