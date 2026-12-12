@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0B0A">
+<title>تشخيص أعطال المركبة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0A'/%3E%3Cpath d='M6 22h20M6 10h20' stroke='%23EDE8DF' stroke-width='1.5'/%3E%3Cpath d='M16 6v20' stroke='%23D9982E' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 28 28" aria-hidden="true">
+      <rect x="0.5" y="0.5" width="27" height="27" fill="none" stroke="currentColor" stroke-opacity=".35"/>
+      <path d="M7 20.5h14M7 7.5h14" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M14 5v18" stroke="var(--accent)" stroke-width="1.6"/>
+      <circle cx="14" cy="14" r="2.6" fill="none" stroke="var(--accent)" stroke-width="1.2"/>
+    </svg>
+    <div class="brand-text">
+      <span class="brand-name">تشخيص أعطال المركبة</span>
+      <span class="brand-tag mono">EXPERT SYSTEM</span>
+    </div>
+  </div>
+
+  <nav class="tabs" aria-label="الأقسام">
+    <button class="tab is-on" data-view="diagnose" type="button">التشخيص</button>
+    <button class="tab" data-view="rules" type="button">القواعد</button>
+  </nav>
+
+  <div class="status" id="status" aria-live="polite">
+    <span class="dot" data-dot></span>
+    <span class="status-txt" data-health>جارٍ التحقق…</span>
+  </div>
+</header>
+
+<main class="layout">
+
+  <aside class="rail" id="rail" aria-label="اختيار الأعراض">
+    <div class="rail-head">
+      <h2>الأعراض</h2>
+      <span class="mono rail-count" id="railCount">—</span>
+    </div>
+
+    <div class="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" spellcheck="false"
+             placeholder="ابحث في الأعراض" aria-label="ابحث في الأعراض">
+      <button class="search-x" id="qClear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+    </div>
+
+    <div class="picked" id="picked" hidden>
+      <div class="picked-head">
+        <span>المختار <b class="mono" id="pickedN">0</b></span>
+        <button class="linkbtn" id="clearAll" type="button">مسح</button>
+      </div>
+      <ul class="picked-list" id="pickedList"></ul>
+    </div>
+
+    <div class="list" id="list" role="group" aria-label="قائمة الأعراض"></div>
+
+    <div class="rail-foot">
+      <button class="btn-primary" id="run" type="button" disabled>
+        <span>شخّص</span><span class="mono" id="runN">0</span>
+      </button>
+    </div>
+  </aside>
+
+  <section class="panel" id="panel">
+
+    <!-- ============ DIAGNOSE VIEW ============ -->
+    <div class="view" id="viewDiagnose">
+
+      <div class="strip">
+        <button class="backpick" id="backPick" type="button">الأعراض</button>
+        <ol class="steps" id="steps">
+          <li class="step" data-s="1"><i class="mono">01</i><span>الأعراض</span></li>
+          <li class="step" data-s="2"><i class="mono">02</i><span>التشخيص</span></li>
+          <li class="step" data-s="3"><i class="mono">03</i><span>النتيجة</span></li>
+        </ol>
+      </div>
+
+      <div class="panel-body" id="panelBody" aria-live="polite">
+
+        <!-- idle -->
+        <div class="state state-idle" id="sIdle">
+          <div class="idle-top">
+            <h2 class="state-h">اختار الأعراض من القائمة</h2>
+          </div>
+          <div class="thead" aria-hidden="true">
+            <span class="mono">#</span><span>المكوّن</span><span>النظام</span><span>أعراض</span><span>الدرجة</span>
+          </div>
+          <p class="idle-note">النتائج هتظهر هنا بعد التشخيص.</p>
+        </div>
+
+        <!-- loading -->
+        <div class="state state-loading" id="sLoading" hidden>
+          <div class="load-head">
+            <span class="load-label">جارٍ التشخيص</span>
+            <span class="load-line"><i></i></span>
+          </div>
+          <div class="skel" id="skel"></div>
+        </div>
+
+        <!-- error -->
+        <div class="state state-error" id="sError" hidden>
+          <p class="state-k mono" id="errCode">HTTP 000</p>
+          <h2 class="state-h">الخدمة مش متاحة</h2>
+          <p class="state-p" id="errMsg">السيرفر مش بترد. جرّب تاني.</p>
+          <button class="btn-ghost" id="retry" type="button">جرّب تاني</button>
+        </div>
+
+        <!-- empty results -->
+        <div class="state state-empty" id="sEmpty" hidden>
+          <p class="state-k mono">0 نتيجة</p>
+          <h2 class="state-h">مفيش مناطق مطابقة</h2>
+          <p class="state-p">الأعراض المختارة مش مربوطة بأي مكوّن في القاعدة.</p>
+          <button class="btn-ghost" id="backToPick" type="button">غيّر الأعراض</button>
+        </div>
+
+        <!-- results -->
+        <div class="results" id="sResults" hidden>
+          <div class="results-head">
+            <h2>مناطق العطل المحتملة</h2>
+            <span class="results-meta" id="resultsMeta"></span>
+          </div>
+          <div class="unknown" id="unknown" hidden></div>
+          <div class="thead" aria-hidden="true">
+            <span class="mono">#</span><span>المكوّن</span><span>النظام</span><span>أعراض</span><span>الدرجة</span>
+          </div>
+          <div class="rows" id="rows"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============ RULES VIEW ============ -->
+    <div class="view" id="viewRules" hidden>
+      <div class="strip">
+        <ol class="steps"><li class="step is-on"><i class="mono">R</i><span>قواعد الاستدلال</span></li></ol>
+      </div>
+      <div class="panel-body">
+        <div class="rules" id="rules"></div>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="foot">
+  <p>مناطق عطل محتملة، مش تشخيص مؤكد. أكّدها بالفحوصات المذكورة أو مع ميكانيكي.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
