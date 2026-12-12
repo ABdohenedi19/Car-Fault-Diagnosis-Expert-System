@@ -253,13 +253,11 @@ Car-Fault-Diagnosis-Expert-System/
 - [x] Inspected the main ontology relationships.
 - [x] Developed the Neo4j graph database.
 - [x] Added the Neo4j implementation to the project repository.
-
-### Remaining Work
-- [ ] Develop the Python diagnostic inference engine.
-- [ ] Integrate the inference engine with the Neo4j knowledge graph.
-- [ ] Integrate PostgreSQL for diagnosis history and application data.
-- [ ] Develop the Streamlit user interface.
-- [ ] Test the complete diagnostic workflow.
+- [x] Develop the Python diagnostic inference engine.
+- [x] Integrate the inference engine with the Neo4j knowledge graph.
+- [x] Integrate PostgreSQL for diagnosis history and application data.
+- [x] Develop the Streamlit user interface.
+- [x] Test the complete diagnostic workflow.
 
 
 
