@@ -52,7 +52,13 @@ def build_report(kb, facts, why):
         matched = [s for s in all_symptoms if ("symptom", s) in facts]
         missing = [s for s in all_symptoms if ("symptom", s) not in facts]
         score = round(len(matched) / len(all_symptoms), 2) if all_symptoms else 0.0
-        fired = sorted({rule_id for rule_id, _ in why.get(("component", cid), [])})
+        fired = ["R1"]
+        if kb.procedures_of[cid]:
+            fired.append("R2")
+        if any(kb.results_of[p] for p in kb.procedures_of[cid]):
+            fired.append("R3")
+        if kb.system_of.get(cid):
+            fired.append("R4")
         results.append({
             "component_id": cid,
             "component": kb.name(cid),
