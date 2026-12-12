@@ -166,76 +166,16 @@ This verified the expected connections in the inspected ontology example.
 
 ## Neo4j Graph Database Development
 
-The Neo4j graph database implementation has been completed as a separate project component.
+- [x] Created the five main OWL classes.
+- [x] Defined the initial object properties.
+- [x] Defined the initial data property.
+- [x] Generated OWL individuals from CSV data.
+- [x] Generated object property assertions from the prepared relationships and entity references.
+- [x] Exported the ontology as an OWL file.
+- [x] Imported the OWL file into WebProtégé.
+- [x] Verified the imported individuals and inspected the main relationships.
 
-The purpose of this stage is to represent the automotive knowledge in graph form, making it possible to navigate and query relationships between the different entities.
 
-The graph database is based on the same main knowledge structure used in the ontology:
-
-```text
-VehicleSystem
-    |
-    | hasComponent
-    v
-Component
-    |                    |
-    | hasSymptom         | hasDiagnosticProcedure
-    v                    v
-Symptom             DiagnosticProcedure
-                            |
-                            | producesResult
-                            v
-                     DiagnosticResult
-```
-
-### Main Graph Relationships
-
-| Relationship | Description |
-|---|---|
-| `hasComponent` | Connects vehicle systems to their components |
-| `hasSymptom` | Connects components to their associated symptoms |
-| `hasDiagnosticProcedure` | Connects components to diagnostic procedures |
-| `producesResult` | Connects diagnostic procedures to possible results |
-
-The Neo4j implementation is maintained in the `Graph Database` directory.
-
-This graph database provides the knowledge storage and querying layer for future integration with the Python diagnostic inference engine.
-
-## Repository Structure
-
-```text
-Car-Fault-Diagnosis-Expert-System/
-│
-├── README.md
-│
-├── Data/
-│   ├── automotive_faults_aktc_obike_et_al.json
-│   ├── brake_faults_flowchart.png
-│   ├── electrical_faults_flowchart.png
-│   ├── engine_overheating_flowchart.png
-│   ├── transmission_faults_flowchart.png
-│   ├── generate_car_fault_csvs.py
-│   │
-│   └── car_fault_csv_output/
-│       ├── Components.csv
-│       ├── Diagnostic_Procedures.csv
-│       ├── Diagnostic_Results.csv
-│       ├── Relationships.csv
-│       ├── Relationships_Generator.py
-│       ├── Symptoms.csv
-│       └── Vehicle_Systems.csv
-│
-├── Ontology/
-│   ├── CarFaultDiagnosis.owl
-│   └── generate_ontology.py
-│
-└── Graph Database/
-    └── Neo4j implementation files
-```
-
-*Note: The Graph Database directory contains the implementation files provided by the Neo4j team member. The exact file names may vary.*
-
-## Current Project Progress
 
 ### Completed
 
@@ -250,16 +190,12 @@ Car-Fault-Diagnosis-Expert-System/
 - [x] Defined the five main ontology classes.
 - [x] Defined the initial object properties and data property.
 - [x] Generated and imported 902 individuals into WebProtégé.
-- [x] Inspected the main ontology relationships.
-- [x] Developed the Neo4j graph database.
-- [x] Added the Neo4j implementation to the project repository.
-- [x] Develop the Python diagnostic inference engine.
-- [x] Integrate the inference engine with the Neo4j knowledge graph.
-- [x] Integrate PostgreSQL for diagnosis history and application data.
+- [x] Verified the main object property relationships visually.
+- [x] Define logical restrictions and class axioms.
+- [x] Run an OWL reasoner and validate ontology consistency.
+- [x] Refine the ontology based on reasoning results.
+- [x] Integrate the ontology with Neo4j and the Python inference engine.
 - [x] Develop the Streamlit user interface.
-- [x] Test the complete diagnostic workflow.
-
-
 
 ## Data Source and Attribution
 
@@ -270,9 +206,3 @@ The initial dataset is published on Zenodo:
 The Zenodo record indicates a **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
 
 The original dataset should be properly attributed when redistributing or using derived material, in accordance with the license terms.
-
-The initial dataset is published on Zenodo:
-
-[Automotive Faults Dataset for Diagnostic and Maintenance Systems](https://zenodo.org/records/15626055)
-
-The Zenodo record indicates a **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. Retain the source attribution and review the record's license terms when redistributing the dataset or derived material.
