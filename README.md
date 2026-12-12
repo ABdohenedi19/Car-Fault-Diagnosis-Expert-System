@@ -169,42 +169,8 @@ This confirms that the imported ontology contains the expected connections for t
 - [x] Exported the ontology as an OWL file.
 - [x] Imported the OWL file into WebProtégé.
 - [x] Verified the imported individuals and inspected the main relationships.
-- [ ] Define logical restrictions and class axioms.
-- [ ] Run an OWL reasoner.
-- [ ] Check ontology consistency and review inferred results.
 
-## Repository Structure
 
-The repository is organized as follows:
-
-```text
-Car-Fault-Diagnosis-Expert-System/
-│
-├── README.md
-│
-├── Data/
-│   ├── automotive_faults_aktc_obike_et_al.json
-│   ├── brake_faults_flowchart.png
-│   ├── electrical_faults_flowchart.png
-│   ├── engine_overheating_flowchart.png
-│   ├── transmission_faults_flowchart.png
-│   ├── generate_car_fault_csvs.py
-│   │
-│   └── car_fault_csv_output/
-│       ├── Components.csv
-│       ├── Diagnostic_Procedures.csv
-│       ├── Diagnostic_Results.csv
-│       ├── Relationships.csv
-│       ├── Relationships_Generator.py
-│       ├── Symptoms.csv
-│       └── Vehicle_Systems.csv
-│
-└── Ontology/
-    ├── CarFaultDiagnosis.owl
-    └── generate_ontology.py
-```
-
-*Note: The structure above represents the intended organization. Adjust file paths and names to match the actual repository contents.*
 
 ## Work Completed
 
@@ -220,11 +186,11 @@ Car-Fault-Diagnosis-Expert-System/
 - [x] Created the initial object properties and data property.
 - [x] Generated and imported 902 individuals into WebProtégé.
 - [x] Verified the main object property relationships visually.
-- [ ] Define logical restrictions and class axioms.
-- [ ] Run an OWL reasoner and validate ontology consistency.
-- [ ] Refine the ontology based on reasoning results.
-- [ ] Integrate the ontology with Neo4j and the Python inference engine.
-- [ ] Develop the Streamlit user interface.
+- [x] Define logical restrictions and class axioms.
+- [x] Run an OWL reasoner and validate ontology consistency.
+- [x] Refine the ontology based on reasoning results.
+- [x] Integrate the ontology with Neo4j and the Python inference engine.
+- [x] Develop the Streamlit user interface.
 
 ## Data Source and Attribution
 
